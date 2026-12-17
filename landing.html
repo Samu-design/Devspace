@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CheatCodeWin_ — Real world Challenges. Cheat* your way in. & Win Prizes" />
+  <title>CheatCodeWin_ — Real world Challenges. & Win Prizes</title>
+  <link rel="icon" type="image/png" sizes="128x128" href="favicon.png" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fira+Code:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="landing.css" />
+</head>
+
+<body>
+  <!-- Ambient Gradients and Grid Background -->
+  <div class="bg-decorations" aria-hidden="true">
+    <div class="radial-glow-top"></div>
+    <div class="radial-glow-center"></div>
+    <div class="grid-canvas"></div>
+  </div>
+
+  <!-- Quick Floating Back Pill to Devspace Portfolio -->
+  <a href="index.html" class="devspace-back-pill" title="Return to Devspace Workspace">
+    <span class="devspace-back-dot" aria-hidden="true"></span>
+    <span>&larr; Devspace Workspace</span>
+  </a>
+
+  <div class="page-container">
+
+    <!-- ==========================================================================
+         Floating Glass Navigation Bar
+         ========================================================================== -->
+    <header class="navbar-wrap">
+      <nav class="floating-navbar" aria-label="Main Navigation">
+        <!-- Logo -->
+        <a href="#home" class="brand-link" aria-label="CheatCodeWin Homepage">
+          <span class="brand-chevrons" aria-hidden="true">&gt;&gt;&gt;</span>
+          <span class="brand-text">CheatCodeWin<span class="brand-cursor">_</span></span>
+        </a>
+
+        <!-- Center Nav Items -->
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#challenges" class="nav-link">Explore</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+        </ul>
+
+        <!-- Action Button -->
+        <button class="btn-login" id="loginBtn" type="button">Log In</button>
+      </nav>
+    </header>
+
+    <!-- ==========================================================================
+         Hero Section
+         ========================================================================== -->
+    <main>
+      <section class="hero-section" id="home">
+        <h1 class="hero-headline">
+          Real world Challenges.<br />
+          Cheat<span class="asterisk">*</span> your way in. &amp; Win Prizes
+        </h1>
+
+        <button class="btn-how-win" id="howToWinBtn" type="button" aria-haspopup="dialog">
+          How to win challenge?
+        </button>
+      </section>
+
+      <!-- ==========================================================================
+           Visual Showcase Centerpiece
+           ========================================================================== -->
+      <section class="showcase-stage" aria-label="Interactive Challenge Showcase">
+
+        <!-- Left Column: Tool Badges Stack -->
+        <div class="tools-stack-wrap" aria-label="Allowed Developer Resources">
+          
+          <!-- YouTube Badge -->
+          <div class="tool-badge" title="Use YouTube tutorials and walkthroughs">
+            <span class="tool-icon-svg">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="#ff0000">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </span>
+            <span>YouTube</span>
+          </div>
+
+          <!-- ChatGPT Badge -->
+          <div class="tool-badge" title="Leverage ChatGPT and AI Prompts">
+            <span class="tool-icon-svg">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="#10a37f">
+                <path d="M22.28 10.37a5.55 5.55 0 0 0-.47-4.48 5.67 5.67 0 0 0-4.66-2.82 5.57 5.57 0 0 0-4.14-1.8 5.64 5.64 0 0 0-5.36 3.89 5.57 5.57 0 0 0-3.87 2.8 5.63 5.63 0 0 0 .68 6.08 5.55 5.55 0 0 0 .47 4.48 5.67 5.67 0 0 0 4.66 2.82 5.57 5.57 0 0 0 4.14 1.8 5.64 5.64 0 0 0 5.36-3.89 5.57 5.57 0 0 0 3.87-2.8 5.63 5.63 0 0 0-.68-6.08zm-8.8 9.94a4.34 4.34 0 0 1-2.65-.9l.14-.08 4.4-2.54a.65.65 0 0 0 .33-.57v-6.2l1.86 1.07a.06.06 0 0 1 .03.05v5.1a4.36 4.36 0 0 1-4.11 4.07zm-7.66-3.3a4.33 4.33 0 0 1-.52-2.75l.14.08 4.4 2.54a.65.65 0 0 0 .66 0l5.37-3.1v2.15a.06.06 0 0 1-.03.05l-4.42 2.55a4.36 4.36 0 0 1-5.6-1.47zm-1.87-8.31a4.34 4.34 0 0 1 2.13-1.85v5.17a.65.65 0 0 0 .33.56l5.37 3.1-1.86 1.08a.06.06 0 0 1-.06 0l-4.42-2.55a4.36 4.36 0 0 1-1.49-5.51zm12.9 2.54l-5.37-3.1 1.86-1.07a.06.06 0 0 1 .06 0l4.42 2.55a4.36 4.36 0 0 1 1.49 5.51 4.34 4.34 0 0 1-2.13 1.85v-5.18a.65.65 0 0 0-.33-.56zm3.03 5.06a4.33 4.33 0 0 1 .52 2.75l-.14-.08-4.4-2.54a.65.65 0 0 0-.66 0l-5.37 3.1v-2.15a.06.06 0 0 1 .03-.05l4.42-2.55a4.36 4.36 0 0 1 5.6 1.47zm-9.3-1.63l-2.42-1.4 2.42-1.4 2.42 1.4-2.42 1.4z"/>
+              </svg>
+            </span>
+            <span>ChatGPT</span>
+          </div>
+
+          <!-- Stack Overflow Badge -->
+          <div class="tool-badge" title="Consult Stack Overflow snippets">
+            <span class="tool-icon-svg">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="#f48024">
+                <path d="M18.986 21.865v-6.404h2.134V24H2.986v-8.539h2.134v6.404h13.866zM6.924 17.599h9.61v2.133h-9.61v-2.133zm.29-4.815l9.262 2.658.59-2.05-9.262-2.659-.59 2.051zm1.758-4.73l8.286 5.163 1.137-1.82-8.286-5.164-1.137 1.82zm3.33-4.444l6.574 7.214 1.584-1.442-6.574-7.214-1.584 1.442zM16.544.205l-1.92 1.018 4.417 8.761 1.92-1.018L16.544.205z"/>
+              </svg>
+            </span>
+            <span>stackoverflow</span>
+          </div>
+
+        </div>
+
+        <!-- Dotted Connector Line -->
+        <div class="connector-line" aria-hidden="true">
+          <div class="connector-dot"></div>
+        </div>
+
+        <!-- Center: Sleek Dark Code Window -->
+        <div class="code-window" role="region" aria-label="Live Code Challenge Preview">
+          <div class="code-header">
+            <div class="traffic-dots">
+              <span class="dot dot-red" aria-hidden="true"></span>
+              <span class="dot dot-yellow" aria-hidden="true"></span>
+              <span class="dot dot-green" aria-hidden="true"></span>
+            </div>
+            <span class="code-filename">TalkATive.jsx</span>
+          </div>
+
+          <div class="code-body" title="Click to copy snippet">
+            <div class="code-line"><span class="line-num">32</span><span class="line-content"><span class="syn-bracket">&lt;</span><span class="syn-tag">Container</span> <span class="syn-attr">maxW</span>=<span class="syn-str">"xl"</span> <span class="syn-attr">centerContent</span><span class="syn-bracket">&gt;</span></span></div>
+            <div class="code-line"><span class="line-num">33</span><span class="line-content">  <span class="syn-bracket">&lt;</span><span class="syn-tag">Box</span> <span class="syn-prop">{...styles.header}</span><span class="syn-bracket">&gt;</span></span></div>
+            <div class="code-line"><span class="line-num">34</span><span class="line-content">    <span class="syn-bracket">&lt;</span><span class="syn-tag">Text</span> <span class="syn-prop">{...styles.headerText}</span><span class="syn-bracket">&gt;</span><span class="syn-text">Talk-A-Tive</span><span class="syn-bracket">&lt;/</span><span class="syn-tag">Text</span><span class="syn-bracket">&gt;</span></span></div>
+            <div class="code-line"><span class="line-num">35</span><span class="line-content">  <span class="syn-bracket">&lt;/</span><span class="syn-tag">Box</span><span class="syn-bracket">&gt;</span></span></div>
+            <div class="code-line"><span class="line-num">36</span><span class="line-content">  <span class="syn-bracket">&lt;</span><span class="syn-tag">Box</span> <span class="syn-attr">bg</span>=<span class="syn-str">"white"</span> <span class="syn-attr">w</span>=<span class="syn-str">"100%"</span> <span class="syn-prop">p{4}</span> <span class="syn-attr">borderRadius</span>=<span class="syn-str">"lg"</span> <span class="syn-attr">borderWidth</span>=<span class="syn-str">"1px"</span><span class="syn-bracket">&gt;</span></span></div>
+            <div class="code-line"><span class="line-num">37</span><span class="line-content">    <span class="syn-bracket">&lt;</span><span class="syn-tag">Tabs</span> <span class="syn-attr">isFitted</span> <span class="syn-attr">variant</span>=<span class="syn-str">"soft-rounded"</span><span class="syn-bracket">&gt;</span></span></div>
+            <div class="code-line"><span class="line-num">38</span><span class="line-content">      <span class="syn-bracket">&lt;</span><span class="syn-tag">TabsList</span> <span class="syn-attr">mb</span>=<span class="syn-str">"1em"</span><span class="syn-bracket">&gt;</span></span></div>
+            <div class="code-line"><span class="line-num">39</span><span class="line-content">        <span class="syn-bracket">&lt;</span><span class="syn-tag">Tab</span><span class="syn-bracket">&gt;</span><span class="syn-text">Login</span><span class="syn-bracket">&lt;/</span><span class="syn-tag">Tab</span><span class="syn-bracket">&gt;</span></span></div>
+            <div class="code-line"><span class="line-num">40</span><span class="line-content">        <span class="syn-bracket">&lt;</span><span class="syn-tag">Tab</span><span class="syn-bracket">&gt;</span><span class="syn-text">Sign Up</span><span class="syn-bracket">&lt;/</span><span class="syn-tag">Tab</span><span class="syn-bracket">&gt;</span></span></div>
+          </div>
+        </div>
+
+        <!-- Right Column: Glass Trophies Group -->
+        <div class="trophies-wrap" aria-hidden="true">
+          <!-- Small Left Trophy -->
+          <div class="trophy-side">
+            <svg viewBox="0 0 60 70" width="55" height="65">
+              <path d="M15 10 h30 v25 c0 10 -6 18 -15 18 s-15 -8 -15 -18 z" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" />
+              <path d="M15 14 c-8 0 -12 6 -12 12 s4 10 12 10" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
+              <path d="M45 14 c8 0 12 6 12 12 s-4 10 -12 10" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
+              <path d="M26 53 h8 v8 h-8 z" fill="rgba(255,255,255,0.18)" />
+              <rect x="20" y="61" width="20" height="6" rx="2" fill="rgba(255,255,255,0.25)" />
+            </svg>
+          </div>
+
+          <!-- Main Center Glass Trophy -->
+          <div class="trophy-main">
+            <svg viewBox="0 0 110 130" width="105" height="125">
+              <defs>
+                <linearGradient id="trophyGlass" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="rgba(255, 255, 255, 0.45)" />
+                  <stop offset="30%" stop-color="rgba(216, 180, 254, 0.25)" />
+                  <stop offset="70%" stop-color="rgba(168, 85, 247, 0.15)" />
+                  <stop offset="100%" stop-color="rgba(255, 255, 255, 0.08)" />
+                </linearGradient>
+                <linearGradient id="trophyGlint" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="rgba(255, 255, 255, 0.8)" />
+                  <stop offset="100%" stop-color="transparent" />
+                </linearGradient>
+              </defs>
+              <!-- Cup Body -->
+              <path d="M28 20 h54 v42 c0 18 -12 32 -27 32 s-27 -14 -27 -32 z" fill="url(#trophyGlass)" stroke="rgba(255, 255, 255, 0.35)" stroke-width="2" />
+              <!-- Highlight Glint -->
+              <path d="M33 24 h18 c-4 15 -7 30 -5 45" fill="none" stroke="url(#trophyGlint)" stroke-width="2" opacity="0.6" />
+              <!-- Left Handle -->
+              <path d="M28 26 C12 26 5 38 5 48 c0 12 8 20 23 20" fill="none" stroke="rgba(255, 255, 255, 0.3)" stroke-width="3" stroke-linecap="round" />
+              <!-- Right Handle -->
+              <path d="M82 26 C98 26 105 38 105 48 c0 12 -8 20 -23 20" fill="none" stroke="rgba(255, 255, 255, 0.3)" stroke-width="3" stroke-linecap="round" />
+              <!-- Stem -->
+              <path d="M48 94 h14 v16 h-14 z" fill="rgba(255, 255, 255, 0.2)" stroke="rgba(255, 255, 255, 0.3)" stroke-width="1.5" />
+              <!-- Base Platform -->
+              <rect x="36" y="110" width="38" height="12" rx="4" fill="rgba(255, 255, 255, 0.28)" stroke="rgba(255, 255, 255, 0.4)" stroke-width="1.5" />
+              <rect x="30" y="118" width="50" height="6" rx="2" fill="rgba(255, 255, 255, 0.15)" />
+            </svg>
+          </div>
+
+          <!-- Small Right Trophy -->
+          <div class="trophy-side">
+            <svg viewBox="0 0 60 70" width="55" height="65">
+              <path d="M15 10 h30 v25 c0 10 -6 18 -15 18 s-15 -8 -15 -18 z" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" />
+              <path d="M15 14 c-8 0 -12 6 -12 12 s4 10 12 10" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
+              <path d="M45 14 c8 0 12 6 12 12 s-4 10 -12 10" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2" />
+              <path d="M26 53 h8 v8 h-8 z" fill="rgba(255,255,255,0.18)" />
+              <rect x="20" y="61" width="20" height="6" rx="2" fill="rgba(255,255,255,0.25)" />
+            </svg>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ==========================================================================
+           Active Challenges Section
+           ========================================================================== -->
+      <section class="content-section" id="challenges">
+        <div class="section-head">
+          <span class="section-badge">WEEKLY BOUNTIES</span>
+          <h2 class="section-title">Trending Real-World Challenges</h2>
+          <p class="section-sub">Solve practical engineering problems using any tools, AI, and documentation. Pass tests, ship code, win cash prizes.</p>
+        </div>
+
+        <div class="challenges-grid">
+
+          <!-- Challenge 1 -->
+          <article class="challenge-card">
+            <div class="card-top">
+              <span class="challenge-tag">FULL-STACK</span>
+              <span class="bounty-amount">$1,500</span>
+            </div>
+            <h3 class="challenge-title">Talk-A-Tive Realtime Messenger</h3>
+            <p class="challenge-desc">
+              Build a real-time chat interface with Chakra UI / React, WebSockets group chat, typing indicators, and user presence status.
+            </p>
+            <div class="challenge-meta">
+              <span>Stack: React + Socket.io</span>
+              <button class="btn-card-action" type="button">Start &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Challenge 2 -->
+          <article class="challenge-card">
+            <div class="card-top">
+              <span class="challenge-tag">PERFORMANCE</span>
+              <span class="bounty-amount">$850</span>
+            </div>
+            <h3 class="challenge-title">Infinite Canvas Optimizer</h3>
+            <p class="challenge-desc">
+              Refactor a laggy 10,000-node DOM whiteboard into an ultra-smooth 60fps virtualized viewport with spatial indexing.
+            </p>
+            <div class="challenge-meta">
+              <span>Stack: TypeScript + WebGL</span>
+              <button class="btn-card-action" type="button">Start &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Challenge 3 -->
+          <article class="challenge-card">
+            <div class="card-top">
+              <span class="challenge-tag">AI INTEGRATION</span>
+              <span class="bounty-amount">$2,000</span>
+            </div>
+            <h3 class="challenge-title">Code Smells Auto-Fixer</h3>
+            <p class="challenge-desc">
+              Create a Git webhook service that automatically analyzes incoming Pull Requests with an LLM and opens autofix suggestions.
+            </p>
+            <div class="challenge-meta">
+              <span>Stack: Node.js + OpenAI</span>
+              <button class="btn-card-action" type="button">Start &rarr;</button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ==========================================================================
+           About & The Philosophy Section
+           ========================================================================== -->
+      <section class="content-section" id="about">
+        <div class="section-head">
+          <span class="section-badge">WHY CHEAT*?</span>
+          <h2 class="section-title">The CheatCodeWin_ Philosophy</h2>
+          <p class="section-sub">In real tech companies, nobody codes in a dark room with the internet unplugged. Great engineers find solutions fast.</p>
+        </div>
+
+        <div class="philosophy-grid">
+          <div class="philo-box">
+            <div class="philo-num">01</div>
+            <h3 class="philo-heading">Zero LeetCode memorization</h3>
+            <p class="philo-text">Forget memorizing obscure binary tree inversions. Our challenges mirror real production architectures, API contracts, and user interactions.</p>
+          </div>
+
+          <div class="philo-box">
+            <div class="philo-num">02</div>
+            <h3 class="philo-heading">Cheat* with every resource</h3>
+            <p class="philo-text">Use ChatGPT, Claude, YouTube walkthroughs, StackOverflow, and GitHub. In the real world, the best resourcefulness wins.</p>
+          </div>
+
+          <div class="philo-box">
+            <div class="philo-num">03</div>
+            <h3 class="philo-heading">Automated Test Verification</h3>
+            <p class="philo-text">Your pull request triggers automated end-to-end and unit test suites. If your code compiles, handles edge cases, and performs, you get paid.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==========================================================================
+           Blog / Community Section
+           ========================================================================== -->
+      <section class="content-section" id="blog">
+        <div class="section-head">
+          <span class="section-badge">COMMUNITY INSIGHTS</span>
+          <h2 class="section-title">From the Devs Who Won</h2>
+          <p class="section-sub">Deep-dives, architecture walkthroughs, and winning submissions from the community.</p>
+        </div>
+
+        <div class="challenges-grid">
+          <article class="challenge-card">
+            <div class="card-top">
+              <span class="challenge-tag">CASE STUDY</span>
+              <span style="color:var(--text-muted);font-size:12px;">5 min read</span>
+            </div>
+            <h3 class="challenge-title">How I won $1,500 in 3 hours using Claude 3.5 &amp; Chakra UI</h3>
+            <p class="challenge-desc">A breakdown of prompt chaining, component scaffolding, and fixing race conditions in WebSockets.</p>
+            <div class="challenge-meta">
+              <span>By @alex_codes</span>
+              <button class="btn-card-action" type="button">Read &rarr;</button>
+            </div>
+          </article>
+
+          <article class="challenge-card">
+            <div class="card-top">
+              <span class="challenge-tag">TUTORIAL</span>
+              <span style="color:var(--text-muted);font-size:12px;">8 min read</span>
+            </div>
+            <h3 class="challenge-title">Top 10 Stack Overflow threads that save modern frontend builds</h3>
+            <p class="challenge-desc">The most critical CSS Grid, hydration mismatch, and React 19 hook solutions every competitive dev needs.</p>
+            <div class="challenge-meta">
+              <span>By @dev_sarah</span>
+              <button class="btn-card-action" type="button">Read &rarr;</button>
+            </div>
+          </article>
+
+          <article class="challenge-card">
+            <div class="card-top">
+              <span class="challenge-tag">OPINION</span>
+              <span style="color:var(--text-muted);font-size:12px;">4 min read</span>
+            </div>
+            <h3 class="challenge-title">Why startups are replacing traditional technical interviews with bounties</h3>
+            <p class="challenge-desc">Why shipping a real repository with documentation is 10x more indicative of success than whiteboard trivia.</p>
+            <div class="challenge-meta">
+              <span>By @founder_dave</span>
+              <button class="btn-card-action" type="button">Read &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==========================================================================
+         Footer
+         ========================================================================== -->
+    <footer class="landing-footer">
+      <div>
+        <span>&copy; <span id="year">2026</span> CheatCodeWin_ &bull; Created by Samuel Divine</span>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Devspace Home</a>
+        <a href="#challenges">Challenges</a>
+        <a href="#about">Rules</a>
+        <a href="https://www.linkedin.com/in/samuel-divine-346425392" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ==========================================================================
+       Modal: How To Win Challenge?
+       ========================================================================== -->
+  <div class="modal-overlay" id="howToWinModal" role="dialog" aria-modal="true" aria-labelledby="howToWinTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeHowToWin" type="button" aria-label="Close dialog">&times;</button>
+      <h3 class="modal-title" id="howToWinTitle">How to Win a Challenge?</h3>
+      <p class="modal-sub">4 simple steps from challenge selection to claiming your bounty.</p>
+
+      <div class="modal-steps">
+        <div class="modal-step-item">
+          <div class="modal-step-badge">1</div>
+          <div class="modal-step-body">
+            <strong>Choose an Active Bounty</strong>
+            <p>Pick a challenge that matches your interest: Frontend, Fullstack, AI tools, or Performance tuning.</p>
+          </div>
+        </div>
+
+        <div class="modal-step-item">
+          <div class="modal-step-badge">2</div>
+          <div class="modal-step-body">
+            <strong>Cheat* Your Way In</strong>
+            <p>Use YouTube tutorials, StackOverflow, ChatGPT, and documentation. Whatever it takes to understand the requirements and build cleanly.</p>
+          </div>
+        </div>
+
+        <div class="modal-step-item">
+          <div class="modal-step-badge">3</div>
+          <div class="modal-step-body">
+            <strong>Submit Your Repository &amp; PR</strong>
+            <p>Connect your GitHub and submit. Our automated testing bot runs linting, unit tests, and performance benchmarks in under 60 seconds.</p>
+          </div>
+        </div>
+
+        <div class="modal-step-item">
+          <div class="modal-step-badge">4</div>
+          <div class="modal-step-body">
+            <strong>Win Prizes &amp; Get Noticed</strong>
+            <p>Top submissions receive instant cash payouts (Stripe/PayPal) and direct hiring introductions to sponsoring tech companies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Modal: Log In
+       ========================================================================== -->
+  <div class="modal-overlay" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeLogin" type="button" aria-label="Close dialog">&times;</button>
+      <h3 class="modal-title" id="loginTitle">Log In to CheatCodeWin_</h3>
+      <p class="modal-sub">Sign in to track your submissions, claim bounties, and climb the leaderboard.</p>
+
+      <form class="modal-form" id="loginForm">
+        <div class="form-group">
+          <label class="form-label" for="userEmail">Email or GitHub Username</label>
+          <input class="form-input" type="text" id="userEmail" placeholder="developer@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="userPass">Password</label>
+          <input class="form-input" type="password" id="userPass" placeholder="••••••••" required />
+        </div>
+
+        <button class="btn-login" style="width:100%;margin-top:10px;padding:12px;" type="submit">
+          Log In &amp; Continue
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="landing.js"></script>
+</body>
+
+</html>

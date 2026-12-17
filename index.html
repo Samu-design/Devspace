@@ -1,0 +1,2077 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A developer workspace for projects, experiments, and creative web builds." />
+  <title>Floating Glass Navigation Bar </title>
+  <link rel="icon" type="image/png" sizes="128x128" href="favicon.png" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="orb orb-one" aria-hidden="true"></div>
+  <div class="orb orb-two" aria-hidden="true"></div>
+  <div class="orb orb-three" aria-hidden="true"></div>
+
+  <main class="shell">
+    <!-- Left Photo Frame -->
+    <aside class="photo-frame" aria-label="Creator photo frame">
+      <a href="https://www.linkedin.com/in/samuel-divine-346425392" target="_blank" rel="noopener noreferrer"
+        class="photo-frame-inner" title="Open Samuel Divine's LinkedIn Profile"
+        aria-label="Open Samuel Divine's LinkedIn Profile">
+        <div class="photo-pin" aria-hidden="true"></div>
+        <div class="photo-glare" aria-hidden="true"></div>
+        <div class="photo-wrapper">
+          <img src="profile.jpg" alt="Creator portrait" class="photo-img" loading="eager" />
+        </div>
+        <div class="photo-caption">
+          <span class="photo-status-dot" aria-hidden="true"></span>
+          <span class="photo-title">Creator</span>
+          <svg class="photo-link-icon" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor"
+            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+        </div>
+      </a>
+    </aside>
+
+    <header class="hero" role="button" tabindex="0" title="Click to refresh site" aria-label="Refresh site">
+      <div class="brand-mark" aria-label="Devspace logo">
+        <img src="favicon.png" alt="Devspace Icon" class="brand-icon" />
+      </div>
+      <p class="eyebrow">DEVSPACE / DEVELOPER WORKSPACE</p>
+      <div class="title-wrap">
+        <h1 id="pageTitle">Explore</h1>
+        <span class="title-dot" aria-hidden="true"></span>
+      </div>
+      <p class="subline" id="subline">
+        Explore code, tools, and ideas.
+      </p>
+    </header>
+
+    <nav class="dock" aria-label="Developer navigation">
+      <div class="dock-glow" aria-hidden="true"></div>
+
+      <div class="nav-track" id="navTrack">
+        <div class="active-bead" id="activeBead" aria-hidden="true"></div>
+
+        <!-- Explore -->
+        <button class="nav-item active" data-page="Explore" type="button">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="m8 8-5 4 5 4" />
+              <path d="m16 8 5 4-5 4" />
+              <path d="m14 5-4 14" />
+            </svg>
+          </span>
+          <span>Explore</span>
+        </button>
+
+        <!-- Work -->
+        <button class="nav-item" data-page="Work" type="button">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 7h16v13H4z" />
+              <path d="M8 7V4h8v3" />
+              <path d="M4 12h16" />
+            </svg>
+          </span>
+          <span>Work</span>
+        </button>
+
+        <!-- Projects -->
+        <button class="nav-item" data-page="Projects" type="button">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="m8 8-4 4 4 4" />
+              <path d="m16 8 4 4-4 4" />
+              <path d="m14 5-4 14" />
+            </svg>
+          </span>
+          <span>Projects</span>
+        </button>
+
+        <!-- Connect -->
+        <button class="nav-item" data-page="Connect" type="button">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M5 12h14" />
+              <path d="m13 6 6 6-6 6" />
+            </svg>
+          </span>
+          <span>Connect</span>
+        </button>
+
+        <!-- Languages -->
+        <button class="nav-item" data-page="Languages" type="button">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2" />
+              <path d="M2 12h20" />
+              <path d="M12 2c2.5 2.8 4 6.2 4 10s-1.5 7.2-4 10" />
+              <path d="M12 2c-2.5 2.8-4 6.2-4 10s1.5 7.2 4 10" />
+            </svg>
+          </span>
+          <span>Languages</span>
+        </button>
+      </div>
+      <button class="mode-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+        <span class="mode-icon sun-icon" aria-hidden="true">☼</span>
+        <span class="mode-icon moon-icon" aria-hidden="true">◐</span>
+      </button>
+    </nav>
+
+    <div class="hint">
+      <span>Navigate</span>
+      <kbd>←</kbd><kbd>→</kbd>
+      <span class="hint-separator"></span>
+      <span>or select a section</span>
+      <span class="hint-separator"></span>
+      <a href="landing.html" class="hint-link-pill" title="View the new CheatCodeWin Landing Page">⚡ CheatCodeWin_ Page
+        ↗</a>
+    </div>
+
+    <section class="preview" id="preview" aria-live="polite">
+      <div class="preview-line"></div>
+      <div class="preview-copy">
+        <span class="preview-label" id="previewLabel">EXPLORE / 01</span>
+        <h2 id="previewTitle">Build. Break. Learn. Repeat.</h2>
+        <p id="previewText">
+          Frontend development is one of the most important areas of web development because it focuses on everything
+          users see and interact with on a website. It combines HTML, CSS, and JavaScript to create functional,
+          attractive, and responsive websites. As technology continues to advance, frontend development is becoming more
+          important in delivering better digital experiences.
+        </p>
+
+        <!-- Featured Project Showcase (for Projects tab) -->
+        <div class="featured-project-preview" id="featuredProjectPreview" style="display: none;"
+          aria-label="Featured project showcase">
+          <div class="project-mockup-frame">
+            <img src="cheatcodewin-preview.jpg" alt="CheatCodeWin Landing Page Preview" class="mockup-thumb" />
+            <div class="mockup-overlay">
+              <a href="landing.html" class="btn-launch-landing" title="Open the full CheatCodeWin Landing Page">
+                <span>Open CheatCodeWin_ Landing Page</span>
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5"
+                  aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-features-chips">
+            <span class="chip-item"> Real-world Challenges</span>
+            <span class="chip-item"> Cash Bounties</span>
+            <span class="chip-item"> AI &amp; YouTube Allowed</span>
+          </div>
+        </div>
+
+        <!-- Connect Profiles Showcase -->
+        <div class="connect-profiles" id="connectProfiles" style="display: none;" aria-label="Contact profiles">
+          <!-- EMAIL -->
+          <a href="mailto:samuelsaforo3@gmail.com" class="connect-card" title="Send email to samuelsaforo3@gmail.com">
+            <div class="connect-card-icon email-bg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="m22 7-10 6L2 7" />
+              </svg>
+            </div>
+            <div class="connect-card-info">
+              <span class="connect-card-label">EMAIL</span>
+              <span class="connect-card-value">samuelsaforo3@gmail.com</span>
+            </div>
+            <span class="connect-card-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <!-- Contact -->
+          <a href="tel:+233502357111" class="connect-card" title="Call or WhatsApp +233502357111">
+            <div class="connect-card-icon phone-bg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </div>
+            <div class="connect-card-info">
+              <span class="connect-card-label">Contact</span>
+              <span class="connect-card-value">+233502357111</span>
+            </div>
+            <span class="connect-card-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/samuel-divine-346425392" target="_blank" rel="noopener noreferrer"
+            class="connect-card" title="Open Samuel Divine on LinkedIn">
+            <div class="connect-card-icon linkedin-bg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+            </div>
+            <div class="connect-card-info">
+              <span class="connect-card-label">LinkedIn</span>
+              <span class="connect-card-value">www.linkedin.com/in/samuel-divine-346425392</span>
+            </div>
+            <span class="connect-card-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+      <div class="preview-number" id="previewNumber">01</div>
+    </section>
+
+    <!-- Explore Showcase Section -->
+    <section class="explore-showcase visible" id="exploreShowcase"
+      aria-label="Explore development structure, tools, startup projects, and daily roadmap">
+      <div class="explore-glass-panel">
+
+        <!-- Header -->
+        <div class="explore-header">
+          <div class="explore-badge">
+            <span class="explore-badge-dot" aria-hidden="true"></span>
+            EXPLORE / FULL-STACK ECOSYSTEM
+          </div>
+          <h2 class="explore-title">Web Development Blueprint</h2>
+          <p class="explore-subline">
+            Deep-dive into frontend &amp; backend architectural structures, essential daily developer tools, hands-on
+            startup MVP blueprints, and structured daily study roadmaps with curated courses.
+          </p>
+        </div>
+
+        <!-- Filter Sub-Nav / Tabs -->
+        <div class="explore-nav-bar" role="tablist" aria-label="Explore categories">
+          <button class="explore-tab active" data-tab="all" type="button" role="tab" aria-selected="true">
+            <span class="explore-tab-icon">✦</span>
+            <span>All Overview</span>
+          </button>
+          <button class="explore-tab" data-tab="architecture" type="button" role="tab" aria-selected="false">
+            <span>Architecture</span>
+          </button>
+          <button class="explore-tab" data-tab="tools" type="button" role="tab" aria-selected="false">
+            <span>Tools &amp; Labs</span>
+          </button>
+          <button class="explore-tab" data-tab="projects" type="button" role="tab" aria-selected="false">
+            <span>Startup MVPs</span>
+          </button>
+          <button class="explore-tab" data-tab="roadmap" type="button" role="tab" aria-selected="false">
+            <span>Daily Roadmap</span>
+          </button>
+        </div>
+
+        <!-- Content Container -->
+        <div class="explore-content">
+
+          <!-- ==========================================
+               PART 1: ARCHITECTURE (Frontend vs Backend)
+               ========================================== -->
+          <div class="explore-category" data-category="architecture">
+            <div class="category-header">
+              <span class="category-step">SECTION 01</span>
+              <h3 class="category-heading">Structural Architecture: Frontend &amp; Backend</h3>
+              <p class="category-desc">Modern web apps are divided into client-side interactivity and server-side
+                compute. Here is how both halves are structured and how they communicate.</p>
+            </div>
+
+            <!-- Architecture Comparison Grid -->
+            <div class="arch-grid">
+
+              <!-- Frontend Architecture Card -->
+              <div class="arch-card frontend-card">
+                <div class="arch-card-header">
+                  <div class="arch-card-icon-group">
+                    <div class="tech-icon-pill" title="HTML5">
+                      <svg viewBox="0 0 28 28" width="22" height="22">
+                        <rect width="28" height="28" rx="7" fill="#E44D26" /><text x="14" y="19" font-family="system-ui"
+                          font-size="12" font-weight="900" fill="#fff" text-anchor="middle">&#x276E;/&#x276F;</text>
+                      </svg>
+                    </div>
+                    <div class="tech-icon-pill" title="CSS3">
+                      <svg viewBox="0 0 28 28" width="22" height="22">
+                        <rect width="28" height="28" rx="7" fill="#264DE4" /><text x="14" y="19" font-family="system-ui"
+                          font-size="12" font-weight="900" fill="#fff" text-anchor="middle">#</text>
+                      </svg>
+                    </div>
+                    <div class="tech-icon-pill" title="JavaScript">
+                      <svg viewBox="0 0 28 28" width="22" height="22">
+                        <rect width="28" height="28" rx="7" fill="#F7DF1E" /><text x="14" y="19" font-family="system-ui"
+                          font-size="12" font-weight="900" fill="#222" text-anchor="middle">JS</text>
+                      </svg>
+                    </div>
+                    <div class="tech-icon-pill" title="React">
+                      <svg viewBox="0 0 28 28" width="22" height="22">
+                        <rect width="28" height="28" rx="7" fill="#20232A" /><text x="14" y="20" font-family="system-ui"
+                          font-size="16" fill="#61DAFB" text-anchor="middle">⚛</text>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="arch-meta">
+                    <span class="arch-tag">CLIENT-SIDE TIERS</span>
+                    <h4 class="arch-title">Frontend Architecture</h4>
+                  </div>
+                </div>
+
+                <p class="arch-summary">
+                  Runs directly in the user's browser runtime. It transforms data into accessible, responsive visual
+                  layouts and handles immediate human feedback, gesture interactions, and client routing.
+                </p>
+
+                <div class="arch-layers">
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">1</div>
+                    <div class="layer-body">
+                      <strong>Presentation &amp; Semantic UI</strong>
+                      <span>HTML5 DOM structure, WCAG accessibility standards, semantic landmarks, and cross-browser
+                        responsive layouts.</span>
+                    </div>
+                  </div>
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">2</div>
+                    <div class="layer-body">
+                      <strong>Styling &amp; Design Systems</strong>
+                      <span>Tailwind CSS utility tokens, CSS Grid/Flexbox layouts, glassmorphism filters, responsive
+                        typography, and dark/light modes.</span>
+                    </div>
+                  </div>
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">3</div>
+                    <div class="layer-body">
+                      <strong>Component Tree &amp; Reactive State</strong>
+                      <span>Modular component decomposition (React, Vue, Svelte), unidirectional data flow, local hooks,
+                        and global stores (Zustand/Redux).</span>
+                    </div>
+                  </div>
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">4</div>
+                    <div class="layer-body">
+                      <strong>Client Routing &amp; SSR Hydration</strong>
+                      <span>SPA routing (React Router) vs SSR/SSG file-system routing (Next.js App Router),
+                        code-splitting, lazy loaded assets.</span>
+                    </div>
+                  </div>
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">5</div>
+                    <div class="layer-body">
+                      <strong>API Querying &amp; Cache Layer</strong>
+                      <span>TanStack Query / SWR, optimistic UI mutations, automatic background refetching, request
+                        deduplication, and error boundaries.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arch-tech-chips">
+                  <span class="tech-chip">React 19</span>
+                  <span class="tech-chip">Next.js 15</span>
+                  <span class="tech-chip">TypeScript</span>
+                  <span class="tech-chip">Tailwind CSS</span>
+                  <span class="tech-chip">Zustand</span>
+                  <span class="tech-chip">Vite</span>
+                </div>
+              </div>
+
+              <!-- Backend Architecture Card -->
+              <div class="arch-card backend-card">
+                <div class="arch-card-header">
+                  <div class="arch-card-icon-group">
+                    <div class="tech-icon-pill" title="Node.js">
+                      <svg viewBox="0 0 28 28" width="22" height="22">
+                        <rect width="28" height="28" rx="7" fill="#339933" /><text x="14" y="19" font-family="system-ui"
+                          font-size="11" font-weight="900" fill="#fff" text-anchor="middle">⬡</text>
+                      </svg>
+                    </div>
+                    <div class="tech-icon-pill" title="Python">
+                      <svg viewBox="0 0 28 28" width="22" height="22">
+                        <rect width="28" height="28" rx="7" fill="#3776AB" /><text x="14" y="19" font-family="system-ui"
+                          font-size="11" font-weight="900" fill="#FFD43B" text-anchor="middle">Py</text>
+                      </svg>
+                    </div>
+                    <div class="tech-icon-pill" title="PostgreSQL">
+                      <svg viewBox="0 0 28 28" width="22" height="22">
+                        <rect width="28" height="28" rx="7" fill="#336791" /><text x="14" y="19" font-family="system-ui"
+                          font-size="10" font-weight="900" fill="#fff" text-anchor="middle">SQL</text>
+                      </svg>
+                    </div>
+                    <div class="tech-icon-pill" title="Redis">
+                      <svg viewBox="0 0 28 28" width="22" height="22">
+                        <rect width="28" height="28" rx="7" fill="#DC382D" /><text x="14" y="19" font-family="system-ui"
+                          font-size="11" font-weight="900" fill="#fff" text-anchor="middle">⚡</text>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="arch-meta">
+                    <span class="arch-tag">SERVER-SIDE TIERS</span>
+                    <h4 class="arch-title">Backend Architecture</h4>
+                  </div>
+                </div>
+
+                <p class="arch-summary">
+                  Runs on servers or cloud functions. It handles confidential business logic, security authentication,
+                  database mutations, caching algorithms, and heavy background worker queues.
+                </p>
+
+                <div class="arch-layers">
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">1</div>
+                    <div class="layer-body">
+                      <strong>API Gateway &amp; Route Controllers</strong>
+                      <span>RESTful and GraphQL endpoints (Express, Fastify, FastAPI), request validation (Zod),
+                        rate-limiting, and CORS configurations.</span>
+                    </div>
+                  </div>
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">2</div>
+                    <div class="layer-body">
+                      <strong>Authentication &amp; Security Layer</strong>
+                      <span>JWT verification, HTTP-only secure cookies, OAuth2 (GitHub/Google), bcrypt password hashing,
+                        CSRF shields, and RBAC roles.</span>
+                    </div>
+                  </div>
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">3</div>
+                    <div class="layer-body">
+                      <strong>Business Domain &amp; Service Logic</strong>
+                      <span>Isolated business operations, payment transaction handlers (Stripe), email dispatchers, and
+                        third-party webhook integrations.</span>
+                    </div>
+                  </div>
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">4</div>
+                    <div class="layer-body">
+                      <strong>Data Persistence &amp; ORM Engine</strong>
+                      <span>PostgreSQL / MongoDB relational &amp; document modeling, ACID transactions, database
+                        indexing, and schema migrations with Prisma ORM.</span>
+                    </div>
+                  </div>
+                  <div class="arch-layer-item">
+                    <div class="layer-bullet">5</div>
+                    <div class="layer-body">
+                      <strong>In-Memory Cache &amp; Job Queues</strong>
+                      <span>Redis caching for high-speed sub-millisecond reads, Pub/Sub channels for realtime
+                        WebSockets, and BullMQ background workers.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="arch-tech-chips">
+                  <span class="tech-chip">Node.js</span>
+                  <span class="tech-chip">Express</span>
+                  <span class="tech-chip">FastAPI</span>
+                  <span class="tech-chip">PostgreSQL</span>
+                  <span class="tech-chip">Prisma</span>
+                  <span class="tech-chip">Redis</span>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Full-Stack Connection Flow Diagram -->
+            <div class="lifecycle-flow">
+              <div class="lifecycle-title">The Full-Stack Communication Lifecycle (Request to Response)</div>
+              <div class="lifecycle-steps">
+                <div class="step-card">
+                  <span class="step-badge">01 Client</span>
+                  <div class="step-name">User Action</div>
+                  <p class="step-text">User clicks button, React state triggers an async fetch with JSON &amp; JWT
+                    header.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-card">
+                  <span class="step-badge">02 Gateway</span>
+                  <div class="step-name">API Gateway</div>
+                  <p class="step-text">Reverse proxy / Express router validates auth, rate limits &amp; parses payload
+                    with Zod.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-card">
+                  <span class="step-badge">03 Service</span>
+                  <div class="step-name">Business Logic</div>
+                  <p class="step-text">Controller executes business logic, checks cache in Redis, queries PostgreSQL via
+                    Prisma.</p>
+                </div>
+                <div class="step-arrow">→</div>
+                <div class="step-card">
+                  <span class="step-badge">04 Client</span>
+                  <div class="step-name">UI Re-render</div>
+                  <p class="step-text">Server returns 200 OK JSON payload; frontend updates store and performs smooth
+                    DOM paint.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- ==========================================
+               PART 2: PRACTICE WITH TOOLS (Labs)
+               ========================================== -->
+          <div class="explore-category" data-category="tools">
+            <div class="category-header">
+              <span class="category-step">SECTION 02</span>
+              <h3 class="category-heading">Practice with Developer Tools</h3>
+              <p class="category-desc">Master the essential toolchain used by top engineering teams with bite-sized
+                daily practice routines.</p>
+            </div>
+
+            <div class="tools-grid">
+
+              <!-- Tool 1: Docker -->
+              <div class="tool-card">
+                <div class="tool-top">
+                  <div class="tool-icon" style="background:#2496ED;">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="#fff">
+                      <path
+                        d="M29.2 12.8c-.5-.4-1.6-.7-2.7-.4-.3-.7-.9-1.3-1.6-1.7-.5-.3-1.2-.5-2.2-.4-.2-.8-.8-1.5-1.5-1.9-.8-.4-1.8-.5-2.7-.2-.2-.8-.7-1.5-1.4-1.9-.9-.5-2-.6-3-.2v-.2c0-1.7-1.3-3.1-3-3.1H5.4c-.6 0-1.1.5-1.1 1.1v9.6c0 5.4 3.7 10 9 11.4 1 .3 2 .4 3 .4 6.7 0 12.2-5.2 12.8-12 .1-.4.1-.7.1-.9 0 0 0-.1 0-.1zm-15.5-4h2.5v2.5h-2.5zm0-3.3h2.5V8h-2.5zm-3.3 3.3h2.5v2.5h-2.5zm0-3.3h2.5V8h-2.5zm-3.3 3.3h2.5v2.5H7.1zm0-3.3h2.5V8H7.1z" />
+                    </svg>
+                  </div>
+                  <div class="tool-info">
+                    <span class="tool-tag">DEVOPS &amp; CONTAINERS</span>
+                    <h4 class="tool-name">Docker &amp; Compose</h4>
+                  </div>
+                </div>
+                <p class="tool-desc">Containerizes apps so code runs identically across macOS, Linux, and cloud servers
+                  without "works on my machine" issues.</p>
+                <div class="tool-exercise">
+                  <span class="exercise-badge">Daily Practice Lab</span>
+                  <p>Write a multi-stage <code>Dockerfile</code> for a Node.js + Vite app and a
+                    <code>docker-compose.yml</code> that spins up a local PostgreSQL &amp; Redis container with health
+                    checks.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Tool 2: Postman -->
+              <div class="tool-card">
+                <div class="tool-top">
+                  <div class="tool-icon" style="background:#FF6C37;">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="#fff">
+                      <path
+                        d="M16 2C8.3 2 2 8.3 2 16s6.3 14 14 14 14-6.3 14-14S23.7 2 16 2zm6.7 9.8l-7.3 7.3-3.1-3.1c-.4-.4-.4-1 0-1.4s1-.4 1.4 0l1.7 1.7 5.9-5.9c.4-.4 1-.4 1.4 0 .4.4.4 1 0 1.4z" />
+                    </svg>
+                  </div>
+                  <div class="tool-info">
+                    <span class="tool-tag">API TESTING</span>
+                    <h4 class="tool-name">Postman &amp; Bruno</h4>
+                  </div>
+                </div>
+                <p class="tool-desc">Test, document, and mock REST and GraphQL APIs before writing any client frontend
+                  code. Test edge cases and authentication flows.</p>
+                <div class="tool-exercise">
+                  <span class="exercise-badge">Daily Practice Lab</span>
+                  <p>Build an environment-variable collection in Postman: create an auth request that automatically
+                    stores JWT tokens in a script variable for all subsequent requests.</p>
+                </div>
+              </div>
+
+              <!-- Tool 3: Git & GitHub -->
+              <div class="tool-card">
+                <div class="tool-top">
+                  <div class="tool-icon" style="background:#F05032;">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="#fff">
+                      <path
+                        d="M30.4 14.5L17.5 1.6c-.8-.8-2.2-.8-3 0L11.6 4.5l3.8 3.8c.9-.3 1.9-.1 2.6.6.7.7.9 1.7.6 2.6l3.7 3.7c.9-.3 1.9-.1 2.6.6 1 1 1 2.7 0 3.8-1 1-2.7 1-3.8 0-.8-.8-1-1.9-.6-2.8l-3.5-3.5v7.2c.4.3.8.7 1 1.2.7 1.3.2 2.9-1.1 3.6-1.3.7-2.9.2-3.6-1.1-.7-1.3-.2-2.9 1.1-3.6.4-.2.9-.3 1.4-.3v-7.3c-.5 0-.9-.1-1.4-.3-.8-.5-1.3-1.4-1.3-2.4 0-.4.1-.7.2-1.1L9 6.2 1.6 13.6c-.8.8-.8 2.2 0 3l12.9 12.9c.8.8 2.2.8 3 0l12.9-12.9c.8-.9.8-2.2 0-3.1z" />
+                    </svg>
+                  </div>
+                  <div class="tool-info">
+                    <span class="tool-tag">VERSION CONTROL</span>
+                    <h4 class="tool-name">Git &amp; GitHub Actions</h4>
+                  </div>
+                </div>
+                <p class="tool-desc">The backbone of team collaboration. Tracks code history, branch merges, pull
+                  requests, automated tests, and continuous deployments.</p>
+                <div class="tool-exercise">
+                  <span class="exercise-badge">Daily Practice Lab</span>
+                  <p>Practice interactive rebase (<code>git rebase -i HEAD~3</code>), squash commits cleanly, and
+                    configure a GitHub Action workflow to run ESLint &amp; Prettier on pull requests.</p>
+                </div>
+              </div>
+
+              <!-- Tool 4: Vite -->
+              <div class="tool-card">
+                <div class="tool-top">
+                  <div class="tool-icon" style="background:#646CFF;">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="#fff">
+                      <path
+                        d="M28.4 4.5L16.7 26.5c-.3.6-1.1.6-1.4 0L3.6 4.5c-.3-.7.2-1.5.9-1.5h22.9c.8 0 1.3.8 1 1.5zm-12.4 4.1l-3.8 8.1 3.5-.7-2 6.8 6.5-9.3-3.4.6 2.8-5.5h-3.6z" />
+                    </svg>
+                  </div>
+                  <div class="tool-info">
+                    <span class="tool-tag">BUILD &amp; BUNDLING</span>
+                    <h4 class="tool-name">Vite &amp; Turbopack</h4>
+                  </div>
+                </div>
+                <p class="tool-desc">Ultra-fast development servers powered by native ES modules. Instant Hot Module
+                  Replacement (HMR) and optimized Rollup production builds.</p>
+                <div class="tool-exercise">
+                  <span class="exercise-badge">Daily Practice Lab</span>
+                  <p>Configure custom path aliases (<code>@components/*</code>), environment variables
+                    (<code>.env</code>), and inspect the production bundle output with rollup-plugin-visualizer.</p>
+                </div>
+              </div>
+
+              <!-- Tool 5: Supabase -->
+              <div class="tool-card">
+                <div class="tool-top">
+                  <div class="tool-icon" style="background:#3ECF8E;">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="#fff">
+                      <path
+                        d="M18.8 2.5c-.7-.9-2.1-.4-2.1.8v10.9h10.1c1.2 0 1.9 1.4 1.1 2.3L13.2 29.5c-.7.9-2.1.4-2.1-.8V17.8H1c-1.2 0-1.9-1.4-1.1-2.3L18.8 2.5z" />
+                    </svg>
+                  </div>
+                  <div class="tool-info">
+                    <span class="tool-tag">BACKEND-AS-A-SERVICE</span>
+                    <h4 class="tool-name">Supabase &amp; Firebase</h4>
+                  </div>
+                </div>
+                <p class="tool-desc">Instant PostgreSQL database with auto-generated REST/GraphQL APIs, built-in
+                  authentication, storage buckets, and realtime subscriptions.</p>
+                <div class="tool-exercise">
+                  <span class="exercise-badge">Daily Practice Lab</span>
+                  <p>Set up Row-Level Security (RLS) policies on a Postgres table so authenticated users can only
+                    <code>SELECT</code> and <code>UPDATE</code> their own user-created records.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Tool 6: Browser DevTools -->
+              <div class="tool-card">
+                <div class="tool-top">
+                  <div class="tool-icon" style="background:#007ACC;">
+                    <svg viewBox="0 0 32 32" width="24" height="24" fill="#fff">
+                      <path d="M22.5 4.5l-13 13 4 4 13-13-4-4zm-14.8 15L4 26l6.5-3.7-2.8-2.8z" />
+                    </svg>
+                  </div>
+                  <div class="tool-info">
+                    <span class="tool-tag">DEBUGGING &amp; AUDITING</span>
+                    <h4 class="tool-name">DevTools &amp; Lighthouse</h4>
+                  </div>
+                </div>
+                <p class="tool-desc">Inspect network waterfall charts, debug JavaScript breakpoints, simulate 3G slow
+                  connections, and audit Core Web Vitals (LCP, FID, CLS).</p>
+                <div class="tool-exercise">
+                  <span class="exercise-badge">Daily Practice Lab</span>
+                  <p>Use the Performance tab to record page rendering, identify memory leaks or redundant re-renders,
+                    and use Lighthouse to achieve a 95+ performance score.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- ==========================================
+               PART 3: STARTUP PROJECTS (MVPs with Examples)
+               ========================================== -->
+          <div class="explore-category" data-category="projects">
+            <div class="category-header">
+              <span class="category-step">SECTION 03</span>
+              <h3 class="category-heading">Small Startup Projects &amp; MVP Blueprints</h3>
+              <p class="category-desc">Real-world full-stack startup project ideas designed to solidify your
+                architecture knowledge and make your portfolio stand out to founders.</p>
+            </div>
+
+            <div class="startup-grid">
+
+              <!-- Project 1 -->
+              <div class="startup-card">
+                <div class="startup-card-top">
+                  <span class="startup-badge mvp-badge">SAAS MVP</span>
+                  <span class="startup-level">Intermediate</span>
+                </div>
+                <h4 class="startup-title">LaunchPulse &mdash; Viral Waitlist &amp; Feedback Engine</h4>
+                <p class="startup-desc">
+                  A high-converting referral waitlist system with automated email verification, referral queue position
+                  tracking, and user feedback collection for upcoming software products.
+                </p>
+
+                <div class="startup-spec-box">
+                  <div class="spec-row">
+                    <span class="spec-label">Frontend:</span>
+                    <span class="spec-val">Next.js 15 (App Router), Tailwind CSS, Framer Motion</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Backend:</span>
+                    <span class="spec-val">Node.js Server Actions, Resend Email API, Stripe Checkout</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Database:</span>
+                    <span class="spec-val">PostgreSQL + Prisma ORM, Redis for rate-limiting</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Key Feature:</span>
+                    <span class="spec-val">Dynamic referral leaderboards where each referral moves user up 5 spots in
+                      priority queue.</span>
+                  </div>
+                </div>
+
+                <div class="startup-footer">
+                  <span class="startup-goal"> Teaches: Serverless functions, viral mechanics, transactional emails
+                    &amp; ACID transactions</span>
+                </div>
+              </div>
+
+              <!-- Project 2 -->
+              <div class="startup-card">
+                <div class="startup-card-top">
+                  <span class="startup-badge real-badge">REAL-TIME</span>
+                  <span class="startup-level">Advanced</span>
+                </div>
+                <h4 class="startup-title">NexusBoard &mdash; Real-Time Collaborative Workspace</h4>
+                <p class="startup-desc">
+                  A Linear/Trello-style project kanban board where multiple teammates can move cards, write markdown
+                  notes, and see live user presence avatars simultaneously.
+                </p>
+
+                <div class="startup-spec-box">
+                  <div class="spec-row">
+                    <span class="spec-label">Frontend:</span>
+                    <span class="spec-val">React 19, @dnd-kit (Drag &amp; Drop), Zustand state store</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Backend:</span>
+                    <span class="spec-val">Express / Fastify, WebSockets (Socket.io) with room multiplexing</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Database:</span>
+                    <span class="spec-val">PostgreSQL for persistent state, Redis Pub/Sub for socket sync</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Key Feature:</span>
+                    <span class="spec-val">Optimistic card updates with automatic conflict rollback when connection
+                      disconnects.</span>
+                  </div>
+                </div>
+
+                <div class="startup-footer">
+                  <span class="startup-goal"> Teaches: Full-duplex WebSockets, distributed state sync, drag-and-drop
+                    UX &amp; Redis Pub/Sub</span>
+                </div>
+              </div>
+
+              <!-- Project 3 -->
+              <div class="startup-card">
+                <div class="startup-card-top">
+                  <span class="startup-badge ai-badge">AI MICRO-APP</span>
+                  <span class="startup-level">Intermediate</span>
+                </div>
+                <h4 class="startup-title">PromptForge &mdash; Developer AI Prompt &amp; Snippet Hub</h4>
+                <p class="startup-desc">
+                  A curated marketplace for software engineering prompts, system instructions, and code snippets with
+                  live token preview, tagging, and one-click API testing.
+                </p>
+
+                <div class="startup-spec-box">
+                  <div class="spec-row">
+                    <span class="spec-label">Frontend:</span>
+                    <span class="spec-val">TypeScript, React, Lucide Icons, Prism.js Syntax Highlighter</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Backend:</span>
+                    <span class="spec-val">Python FastAPI or Node.js, OpenAI / Gemini API streaming</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Database:</span>
+                    <span class="spec-val">Supabase (Postgres with pgvector for semantic search)</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Key Feature:</span>
+                    <span class="spec-val">Vector embedding search to find matching prompts even when keywords don't
+                      match exactly.</span>
+                  </div>
+                </div>
+
+                <div class="startup-footer">
+                  <span class="startup-goal"> Teaches: AI streaming responses, vector embeddings, semantic search
+                    &amp; Supabase RLS</span>
+                </div>
+              </div>
+
+              <!-- Project 4 -->
+              <div class="startup-card">
+                <div class="startup-card-top">
+                  <span class="startup-badge commerce-badge">COMMERCE</span>
+                  <span class="startup-level">Intermediate</span>
+                </div>
+                <h4 class="startup-title">QuickDrop &mdash; Headless Digital Store &amp; Licensing</h4>
+                <p class="startup-desc">
+                  An ultra-fast e-commerce storefront for selling digital developer assets (UI kits, icon sets,
+                  boilerplates) with instant Stripe checkout and expiring download links.
+                </p>
+
+                <div class="startup-spec-box">
+                  <div class="spec-row">
+                    <span class="spec-label">Frontend:</span>
+                    <span class="spec-val">Astro / Vite + React, Tailwind CSS, Stripe Elements</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Backend:</span>
+                    <span class="spec-val">Node.js Express / AWS Lambda, Stripe Webhook Listeners</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Database:</span>
+                    <span class="spec-val">PostgreSQL + AWS S3 / Cloudflare R2 presigned URLs</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-label">Key Feature:</span>
+                    <span class="spec-val">Cryptographically signed, time-limited S3 download links generated on
+                      successful webhook.</span>
+                  </div>
+                </div>
+
+                <div class="startup-footer">
+                  <span class="startup-goal"> Teaches: Payment security, webhook verification, cloud storage
+                    presigning &amp; licensing</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- ==========================================
+               PART 4: DAILY ROADMAP & CURATED COURSES
+               ========================================== -->
+          <div class="explore-category" data-category="roadmap">
+            <div class="category-header">
+              <span class="category-step">SECTION 04</span>
+              <h3 class="category-heading">Daily Study Roadmap &amp; Curated Courses</h3>
+              <p class="category-desc">A structured daily learning system and verified curriculum to take you from
+                fundamentals to confident full-stack builder.</p>
+            </div>
+
+            <!-- Daily Habit / Routine Card -->
+            <div class="daily-routine-card">
+              <div class="routine-header">
+                <div>
+                  <h4 class="routine-title">The "2-Hour Daily Mastery" Formula</h4>
+                  <p class="routine-sub">Consistency beats intensity. Spend 2 focused hours each day following this
+                    balanced breakdown:</p>
+                </div>
+              </div>
+              <div class="routine-timeline">
+                <div class="routine-segment seg-theory">
+                  <span class="seg-time">40 MINS</span>
+                  <strong class="seg-title">Theory &amp; Architecture</strong>
+                  <p class="seg-desc">Read documentation, watch high-signal course lessons, and sketch structural mental
+                    models.</p>
+                </div>
+                <div class="routine-segment seg-build">
+                  <span class="seg-time">65 MINS</span>
+                  <strong class="seg-title">Active Hands-on Coding</strong>
+                  <p class="seg-desc">Build features with zero copy-pasting. Write code, break it, inspect DevTools, and
+                    debug errors.</p>
+                </div>
+                <div class="routine-segment seg-review">
+                  <span class="seg-time">15 MINS</span>
+                  <strong class="seg-title">Git &amp; Daily Journaling</strong>
+                  <p class="seg-desc">Commit clean code with descriptive messages, write 3 takeaways in your dev
+                    journal, push to GitHub.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phased Roadmap Sprints -->
+            <div class="roadmap-sprints">
+              <div class="sprint-card">
+                <div class="sprint-marker">PHASE 01</div>
+                <div class="sprint-days">Days 1 &ndash; 15</div>
+                <h5 class="sprint-title">Frontend Foundations &amp; Modern UI</h5>
+                <ul class="sprint-list">
+                  <li>Master HTML5 semantic tags, forms, and WCAG accessibility</li>
+                  <li>Deep CSS layout mastery: Flexbox, CSS Grid, custom properties &amp; Tailwind</li>
+                  <li>Modern JavaScript (ES6+): Closures, Promises, async/await, Array methods</li>
+                  <li>Small Project: Fully responsive glassmorphism portfolio with dark mode toggle</li>
+                </ul>
+              </div>
+
+              <div class="sprint-card">
+                <div class="sprint-marker">PHASE 02</div>
+                <div class="sprint-days">Days 16 &ndash; 30</div>
+                <h5 class="sprint-title">Components, State &amp; TypeScript</h5>
+                <ul class="sprint-list">
+                  <li>React / Next.js ecosystem: Component architecture, hooks, rendering cycles</li>
+                  <li>TypeScript fundamentals: Interfaces, Generics, strict typing, Zod schema validation</li>
+                  <li>Client-side state &amp; API fetching: TanStack Query and Zustand stores</li>
+                  <li>Small Project: Interactive real-time crypto &amp; stock tracker dashboard with charts</li>
+                </ul>
+              </div>
+
+              <div class="sprint-card">
+                <div class="sprint-marker">PHASE 03</div>
+                <div class="sprint-days">Days 31 &ndash; 45</div>
+                <h5 class="sprint-title">Backend Architecture, DBs &amp; APIs</h5>
+                <ul class="sprint-list">
+                  <li>Node.js / Express &amp; Python FastAPI server architecture</li>
+                  <li>Relational databases with PostgreSQL, SQL queries, indexing, and Prisma ORM</li>
+                  <li>Authentication &amp; security: JWT tokens, HTTP-only cookies, password hashing</li>
+                  <li>Small Project: Production RESTful CRUD API with auth middleware &amp; rate-limiting</li>
+                </ul>
+              </div>
+
+              <div class="sprint-card">
+                <div class="sprint-marker">PHASE 04</div>
+                <div class="sprint-days">Days 46 &ndash; 60</div>
+                <h5 class="sprint-title">Full-Stack Integration &amp; Startup Launch</h5>
+                <ul class="sprint-list">
+                  <li>Connecting frontend client to backend API with optimistic mutations</li>
+                  <li>Docker containerization: Multi-stage builds and docker-compose configurations</li>
+                  <li>Webhooks, payment gateways (Stripe), Redis caching &amp; cloud deployment (Vercel/Render)</li>
+                  <li>Startup Project: Launch your MVP (Waitlist, Kanban, or AI Prompt Store) publicly</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Curated Courses & Guides Grid -->
+            <div class="courses-section">
+              <div class="courses-header">
+                <span class="courses-badge">RECOMMENDED LEARNING PATHS</span>
+                <h4 class="courses-title">Top Rated Free &amp; Open-Source Courses</h4>
+              </div>
+
+              <div class="courses-grid">
+
+                <!-- Course 1 -->
+                <div class="course-card">
+                  <div class="course-top">
+                    <div class="course-icon" style="background:#8C52FF;">
+                      <span style="font-weight:900;color:#fff;font-size:14px;">TOP</span>
+                    </div>
+                    <div class="course-info">
+                      <span class="course-platform">FREE &amp; OPEN SOURCE</span>
+                      <h5 class="course-name">The Odin Project</h5>
+                    </div>
+                  </div>
+                  <p class="course-desc">A legendary free full-stack curriculum that teaches you to think like a
+                    software engineer through practical portfolio projects and Git workflows.</p>
+                  <div class="course-meta-tags">
+                    <span class="c-tag">Full-Stack JavaScript</span>
+                    <span class="c-tag">Project-Centric</span>
+                    <span class="c-tag">Beginner to Pro</span>
+                  </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card">
+                  <div class="course-top">
+                    <div class="course-icon" style="background:#003366;">
+                      <span style="font-weight:900;color:#fff;font-size:14px;">FSO</span>
+                    </div>
+                    <div class="course-info">
+                      <span class="course-platform">UNIVERSITY OF HELSINKI</span>
+                      <h5 class="course-name">Full Stack Open</h5>
+                    </div>
+                  </div>
+                  <p class="course-desc">Rigorous university-level deep dive into modern single-page apps with React,
+                    Redux, Node.js, Express, MongoDB, GraphQL, and TypeScript.</p>
+                  <div class="course-meta-tags">
+                    <span class="c-tag">React &amp; Node</span>
+                    <span class="c-tag">GraphQL &amp; TS</span>
+                    <span class="c-tag">Intermediate</span>
+                  </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card">
+                  <div class="course-top">
+                    <div class="course-icon" style="background:#A51C30;">
+                      <span style="font-weight:900;color:#fff;font-size:14px;">CS50</span>
+                    </div>
+                    <div class="course-info">
+                      <span class="course-platform">HARVARD UNIVERSITY</span>
+                      <h5 class="course-name">CS50x &amp; CS50W</h5>
+                    </div>
+                  </div>
+                  <p class="course-desc">The gold standard in computer science fundamentals: memory management, data
+                    structures, algorithms, followed by web programming with Python and JavaScript.</p>
+                  <div class="course-meta-tags">
+                    <span class="c-tag">Algorithms</span>
+                    <span class="c-tag">Python &amp; Django</span>
+                    <span class="c-tag">Foundational</span>
+                  </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="course-card">
+                  <div class="course-top">
+                    <div class="course-icon" style="background:#0A0A23;">
+                      <span style="font-weight:900;color:#fff;font-size:14px;">(fcc)</span>
+                    </div>
+                    <div class="course-info">
+                      <span class="course-platform">FREECODECAMP</span>
+                      <h5 class="course-name">Full Stack Curriculum</h5>
+                    </div>
+                  </div>
+                  <p class="course-desc">Hands-on, micro-exercise based certifications covering Responsive Design,
+                    JavaScript Algorithms, Relational Databases, and Backend APIs.</p>
+                  <div class="course-meta-tags">
+                    <span class="c-tag">Interactive</span>
+                    <span class="c-tag">Micro-Challenges</span>
+                    <span class="c-tag">Certifications</span>
+                  </div>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="course-card">
+                  <div class="course-top">
+                    <div class="course-icon" style="background:#E11D48;">
+                      <span style="font-weight:900;color:#fff;font-size:14px;">MAP</span>
+                    </div>
+                    <div class="course-info">
+                      <span class="course-platform">COMMUNITY ROADMAPS</span>
+                      <h5 class="course-name">Roadmap.sh</h5>
+                    </div>
+                  </div>
+                  <p class="course-desc">Community-driven visual roadmaps and study guides for Frontend, Backend,
+                    DevOps, PostgreSQL, and Software Architecture with trackable progress.</p>
+                  <div class="course-meta-tags">
+                    <span class="c-tag">Visual Roadmaps</span>
+                    <span class="c-tag">Career Guides</span>
+                    <span class="c-tag">All Levels</span>
+                  </div>
+                </div>
+
+                <!-- Course 6 -->
+                <div class="course-card">
+                  <div class="course-top">
+                    <div class="course-icon" style="background:#1B1B1B;">
+                      <span style="font-weight:900;color:#fff;font-size:14px;">MDN</span>
+                    </div>
+                    <div class="course-info">
+                      <span class="course-platform">MOZILLA DEVELOPER NETWORK</span>
+                      <h5 class="course-name">MDN Web Docs</h5>
+                    </div>
+                  </div>
+                  <p class="course-desc">The definitive web documentation for HTML, CSS, and JavaScript APIs with
+                    comprehensive beginner learning tracks and live interactive editors.</p>
+                  <div class="course-meta-tags">
+                    <span class="c-tag">Web Standards</span>
+                    <span class="c-tag">API Reference</span>
+                    <span class="c-tag">Essential</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Work Showcase Section: Developer Careers & Available Jobs -->
+    <section class="work-showcase" id="workShowcase" aria-label="Developer jobs and career opportunities">
+      <div class="work-glass-panel">
+
+        <!-- Work Header -->
+        <div class="work-header">
+          <div class="work-badge">
+            <span class="work-badge-dot" aria-hidden="true"></span>
+            WORK / DEVELOPER ROLES &amp; OPPORTUNITIES
+          </div>
+          <h2 class="work-title">Developer Career Paths &amp; Jobs</h2>
+          <p class="work-subline">
+            Explore the spectrum of high-demand developer roles across the modern software industry, along with core
+            responsibilities, key tech stacks, and career progression pathways.
+          </p>
+        </div>
+
+        <!-- Job Filter Navigation Tabs -->
+        <div class="work-nav-bar" role="tablist" aria-label="Developer job categories">
+          <button class="work-tab active" data-job="all" type="button" role="tab" aria-selected="true">
+            <span>✦ All Roles</span>
+          </button>
+          <button class="work-tab" data-job="frontend" type="button" role="tab" aria-selected="false">
+            <span> Frontend &amp; UI</span>
+          </button>
+          <button class="work-tab" data-job="backend" type="button" role="tab" aria-selected="false">
+            <span> Backend &amp; APIs</span>
+          </button>
+          <button class="work-tab" data-job="fullstack" type="button" role="tab" aria-selected="false">
+            <span> Full-Stack</span>
+          </button>
+          <button class="work-tab" data-job="cloud" type="button" role="tab" aria-selected="false">
+            <span> Cloud &amp; DevOps</span>
+          </button>
+          <button class="work-tab" data-job="ai" type="button" role="tab" aria-selected="false">
+            <span> AI &amp; Emerging</span>
+          </button>
+        </div>
+
+        <!-- Jobs Grid -->
+        <div class="jobs-grid">
+
+          <!-- 01: Frontend Developer -->
+          <article class="job-card" data-cat="frontend">
+            <div class="job-card-top">
+              <span class="job-cat-badge badge-frontend">CLIENT ARCHITECTURE</span>
+              <span class="job-demand-tag demand-high"> High Demand</span>
+            </div>
+            <div class="job-title-row">
+              <div class="job-icon-box" style="background:rgba(228, 77, 38, 0.15);color:#E44D26;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="job-name">Frontend Engineer / Developer</h3>
+                <span class="job-subtitle">Web, Mobile Web &amp; Design Systems</span>
+              </div>
+            </div>
+            <p class="job-desc">
+              Specializes in building the interactive user-facing visual interfaces of web applications. Ensures
+              accessibility, cross-device responsiveness, fast rendering performance, and smooth animations.
+            </p>
+            <div class="job-responsibilities">
+              <span class="resp-heading">What You Do Daily:</span>
+              <ul class="resp-list">
+                <li>Translate Figma/UI designs into clean, modular React/Next.js/Vue components</li>
+                <li>Implement global &amp; local reactive state stores (Zustand, Redux Toolkit)</li>
+                <li>Optimize Core Web Vitals (LCP, INP, CLS) and critical rendering paths</li>
+                <li>Ensure strict WCAG accessibility (a11y) and keyboard navigation compliance</li>
+              </ul>
+            </div>
+            <div class="job-tech-stack">
+              <span class="tech-pill">React 19</span>
+              <span class="tech-pill">Next.js 15</span>
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">Tailwind CSS</span>
+              <span class="tech-pill">Vite</span>
+              <span class="tech-pill">Framer Motion</span>
+            </div>
+            <div class="job-footer">
+              <span class="job-career">Career Track: Junior Frontend &rarr; Senior UI Engineer &rarr; Staff Design
+                Technologist</span>
+            </div>
+          </article>
+
+          <!-- 02: Backend Developer -->
+          <article class="job-card" data-cat="backend">
+            <div class="job-card-top">
+              <span class="job-cat-badge badge-backend">SERVER &amp; PERSISTENCE</span>
+              <span class="job-demand-tag demand-high"> High Demand</span>
+            </div>
+            <div class="job-title-row">
+              <div class="job-icon-box" style="background:rgba(51, 153, 51, 0.15);color:#339933;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="job-name">Backend Engineer / Developer</h3>
+                <span class="job-subtitle">APIs, Microservices &amp; Databases</span>
+              </div>
+            </div>
+            <p class="job-desc">
+              Engineers the server-side logic, data architectures, and infrastructure that power web applications.
+              Designs secure REST/GraphQL endpoints, manages database schemas, and secures authentication.
+            </p>
+            <div class="job-responsibilities">
+              <span class="resp-heading">What You Do Daily:</span>
+              <ul class="resp-list">
+                <li>Design and document scalable RESTful and GraphQL APIs (Node.js, Python FastAPI, Go)</li>
+                <li>Design relational database schemas, write complex SQL queries, and manage migrations</li>
+                <li>Implement robust authentication (OAuth2, JWT, bcrypt) and rate-limiting middleware</li>
+                <li>Build sub-millisecond in-memory caching with Redis and async worker queues</li>
+              </ul>
+            </div>
+            <div class="job-tech-stack">
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Python FastAPI</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">Prisma ORM</span>
+              <span class="tech-pill">Redis</span>
+              <span class="tech-pill">Docker</span>
+            </div>
+            <div class="job-footer">
+              <span class="job-career">Career Track: Junior Backend &rarr; Senior Systems Engineer &rarr; Principal
+                Backend Architect</span>
+            </div>
+          </article>
+
+          <!-- 03: Full-Stack Developer -->
+          <article class="job-card" data-cat="fullstack">
+            <div class="job-card-top">
+              <span class="job-cat-badge badge-fullstack">END-TO-END PRODUCT</span>
+              <span class="job-demand-tag demand-versatile"> High Versatility</span>
+            </div>
+            <div class="job-title-row">
+              <div class="job-icon-box" style="background:rgba(99, 102, 241, 0.15);color:#6366f1;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="job-name">Full-Stack Engineer / Developer</h3>
+                <span class="job-subtitle">Complete Product Engineering &amp; Startups</span>
+              </div>
+            </div>
+            <p class="job-desc">
+              Bridges both worlds: seamlessly moves between frontend browser interactions and backend server logic. The
+              primary hire for tech startups, SaaS companies, and autonomous engineering squads.
+            </p>
+            <div class="job-responsibilities">
+              <span class="resp-heading">What You Do Daily:</span>
+              <ul class="resp-list">
+                <li>Build complete features from database tables to frontend UI components independently</li>
+                <li>Leverage unified frameworks like Next.js 15 (App Router, Server Actions)</li>
+                <li>Integrate third-party SaaS services: Stripe payments, Resend emails, auth providers</li>
+                <li>Rapidly prototype, test, and ship minimum viable products (MVPs) to production</li>
+              </ul>
+            </div>
+            <div class="job-tech-stack">
+              <span class="tech-pill">Next.js 15</span>
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">Tailwind CSS</span>
+            </div>
+            <div class="job-footer">
+              <span class="job-career">Career Track: Full-Stack Dev &rarr; Lead Product Engineer &rarr; Startup CTO /
+                Co-Founder</span>
+            </div>
+          </article>
+
+          <!-- 04: DevOps & Cloud Infrastructure -->
+          <article class="job-card" data-cat="cloud">
+            <div class="job-card-top">
+              <span class="job-cat-badge badge-cloud">INFRASTRUCTURE &amp; RELIABILITY</span>
+              <span class="job-demand-tag demand-premium"> Premium Compensation</span>
+            </div>
+            <div class="job-title-row">
+              <div class="job-icon-box" style="background:rgba(36, 150, 237, 0.15);color:#2496ED;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="job-name">DevOps &amp; Cloud Infrastructure Engineer</h3>
+                <span class="job-subtitle">Cloud, CI/CD, Containers &amp; SRE</span>
+              </div>
+            </div>
+            <p class="job-desc">
+              Automates the software delivery lifecycle and manages cloud hosting infrastructure. Ensures that
+              applications build, test, deploy, and scale with high availability, security, and zero downtime.
+            </p>
+            <div class="job-responsibilities">
+              <span class="resp-heading">What You Do Daily:</span>
+              <ul class="resp-list">
+                <li>Author automated continuous integration and continuous deployment (CI/CD) pipelines</li>
+                <li>Containerize applications with Docker and orchestrate microservices with Kubernetes</li>
+                <li>Manage Infrastructure as Code (IaC) with Terraform across AWS, GCP, or Azure</li>
+                <li>Monitor production health, uptime, alerting, and log aggregations (Prometheus, Datadog)</li>
+              </ul>
+            </div>
+            <div class="job-tech-stack">
+              <span class="tech-pill">Docker</span>
+              <span class="tech-pill">Kubernetes</span>
+              <span class="tech-pill">AWS / GCP</span>
+              <span class="tech-pill">Terraform</span>
+              <span class="tech-pill">GitHub Actions</span>
+              <span class="tech-pill">Linux</span>
+            </div>
+            <div class="job-footer">
+              <span class="job-career">Career Track: DevOps Engineer &rarr; Site Reliability Engineer (SRE) &rarr; Cloud
+                Architect</span>
+            </div>
+          </article>
+
+          <!-- 05: Mobile App Developer -->
+          <article class="job-card" data-cat="frontend">
+            <div class="job-card-top">
+              <span class="job-cat-badge badge-mobile">MOBILE ECOSYSTEM</span>
+              <span class="job-demand-tag demand-steady"> High Mobile Reach</span>
+            </div>
+            <div class="job-title-row">
+              <div class="job-icon-box" style="background:rgba(97, 218, 251, 0.15);color:#0284c7;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                  <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="job-name">Mobile Application Developer</h3>
+                <span class="job-subtitle">iOS, Android &amp; Cross-Platform Apps</span>
+              </div>
+            </div>
+            <p class="job-desc">
+              Develops apps specifically optimized for touchscreens, mobile hardware sensors, and mobile OS
+              environments. Specializes in smooth 60fps animations, offline data caching, and native API bridges.
+            </p>
+            <div class="job-responsibilities">
+              <span class="resp-heading">What You Do Daily:</span>
+              <ul class="resp-list">
+                <li>Develop cross-platform apps with React Native or Flutter from a single codebase</li>
+                <li>Integrate hardware APIs: Camera, biometric face ID, location GPS, and push notifications</li>
+                <li>Implement offline-first local storage with SQLite, WatermelonDB, or MMKV</li>
+                <li>Manage App Store Connect and Google Play Console release cycles and review compliance</li>
+              </ul>
+            </div>
+            <div class="job-tech-stack">
+              <span class="tech-pill">React Native</span>
+              <span class="tech-pill">Flutter</span>
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">Expo</span>
+              <span class="tech-pill">Swift / Kotlin</span>
+              <span class="tech-pill">Firebase</span>
+            </div>
+            <div class="job-footer">
+              <span class="job-career">Career Track: Mobile Developer &rarr; Senior Mobile Engineer &rarr; Mobile
+                Platform Architect</span>
+            </div>
+          </article>
+
+          <!-- 06: AI Application & LLM Engineer -->
+          <article class="job-card" data-cat="ai">
+            <div class="job-card-top">
+              <span class="job-cat-badge badge-ai">GENERATIVE AI &amp; AGENTS</span>
+              <span class="job-demand-tag demand-booming"> Booming Field</span>
+            </div>
+            <div class="job-title-row">
+              <div class="job-icon-box" style="background:rgba(168, 85, 247, 0.15);color:#a855f7;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1 14.93V17a1 1 0 0 1-2 0v-.07A7 7 0 0 1 5.07 11H5a1 1 0 0 1 0-2h.07A7 7 0 0 1 11 5.07V5a1 1 0 0 1 2 0v.07A7 7 0 0 1 18.93 11H19a1 1 0 0 1 0 2h-.07A7 7 0 0 1 13 16.93z">
+                  </path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="job-name">AI Application &amp; LLM Engineer</h3>
+                <span class="job-subtitle">RAG, AI Agents, Embeddings &amp; Vector DBs</span>
+              </div>
+            </div>
+            <p class="job-desc">
+              Bridges AI foundation models (Gemini, Claude, GPT) with web products. Builds semantic search engines,
+              retrieval-augmented generation (RAG) pipelines, and autonomous multi-agent systems.
+            </p>
+            <div class="job-responsibilities">
+              <span class="resp-heading">What You Do Daily:</span>
+              <ul class="resp-list">
+                <li>Build intelligent RAG pipelines with vector databases (pgvector, Pinecone, Chroma)</li>
+                <li>Connect LLM streaming APIs into real-time UI chats and agent interfaces</li>
+                <li>Implement tool calling, structured JSON output validation, and guardrails</li>
+                <li>Fine-tune open-weight models and optimize prompt context window token efficiency</li>
+              </ul>
+            </div>
+            <div class="job-tech-stack">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">LangChain</span>
+              <span class="tech-pill">LlamaIndex</span>
+              <span class="tech-pill">OpenAI / Gemini API</span>
+              <span class="tech-pill">pgvector</span>
+              <span class="tech-pill">FastAPI</span>
+            </div>
+            <div class="job-footer">
+              <span class="job-career">Career Track: AI Application Dev &rarr; Senior AI Systems Engineer &rarr; Head of
+                AI</span>
+            </div>
+          </article>
+
+          <!-- 07: Application Security Engineer -->
+          <article class="job-card" data-cat="backend">
+            <div class="job-card-top">
+              <span class="job-cat-badge badge-security">SECURITY &amp; COMPLIANCE</span>
+              <span class="job-demand-tag demand-critical"> Mission Critical</span>
+            </div>
+            <div class="job-title-row">
+              <div class="job-icon-box" style="background:rgba(239, 68, 68, 0.15);color:#ef4444;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="job-name">Application Security (AppSec) Engineer</h3>
+                <span class="job-subtitle">Vulnerability Auditing, Auth &amp; SecOps</span>
+              </div>
+            </div>
+            <p class="job-desc">
+              Protects applications and customer data from security vulnerabilities, data breaches, and malicious
+              exploits. Performs code security audits, penetration tests, and sets up authentication defenses.
+            </p>
+            <div class="job-responsibilities">
+              <span class="resp-heading">What You Do Daily:</span>
+              <ul class="resp-list">
+                <li>Identify and remediate OWASP Top 10 vulnerabilities (SQL injection, XSS, CSRF, SSRF)</li>
+                <li>Design secure authentication, single sign-on (SSO), RBAC, and zero-trust policies</li>
+                <li>Integrate automated security vulnerability scanners into GitHub pull requests</li>
+                <li>Perform internal penetration testing and maintain compliance (SOC2, HIPAA, GDPR)</li>
+              </ul>
+            </div>
+            <div class="job-tech-stack">
+              <span class="tech-pill">OWASP</span>
+              <span class="tech-pill">OAuth2 / OIDC</span>
+              <span class="tech-pill">Burp Suite</span>
+              <span class="tech-pill">Cryptography</span>
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">Snyk</span>
+            </div>
+            <div class="job-footer">
+              <span class="job-career">Career Track: AppSec Engineer &rarr; Staff Security Architect &rarr; Chief
+                Information Security Officer (CISO)</span>
+            </div>
+          </article>
+
+          <!-- 08: QA & Test Automation Engineer -->
+          <article class="job-card" data-cat="fullstack">
+            <div class="job-card-top">
+              <span class="job-cat-badge badge-qa">QUALITY &amp; AUTOMATION</span>
+              <span class="job-demand-tag demand-steady"> High Reliability</span>
+            </div>
+            <div class="job-title-row">
+              <div class="job-icon-box" style="background:rgba(20, 184, 166, 0.15);color:#0d9488;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="job-name">QA &amp; Test Automation Engineer</h3>
+                <span class="job-subtitle">End-to-End Testing, CI Gates &amp; SDET</span>
+              </div>
+            </div>
+            <p class="job-desc">
+              Guarantees software reliability and prevents regressions before production code reaches users. Writes
+              automated test suites that verify browser UI flows, API contracts, and load capacity.
+            </p>
+            <div class="job-responsibilities">
+              <span class="resp-heading">What You Do Daily:</span>
+              <ul class="resp-list">
+                <li>Author robust end-to-end user journey tests with Playwright or Cypress</li>
+                <li>Write comprehensive API integration test suites with Postman and Vitest/Jest</li>
+                <li>Execute load, stress, and spike performance benchmarking using k6 or Locust</li>
+                <li>Integrate mandatory passing test checks as pull request gates in CI pipelines</li>
+              </ul>
+            </div>
+            <div class="job-tech-stack">
+              <span class="tech-pill">Playwright</span>
+              <span class="tech-pill">Cypress</span>
+              <span class="tech-pill">Jest / Vitest</span>
+              <span class="tech-pill">Postman</span>
+              <span class="tech-pill">k6 Load Testing</span>
+              <span class="tech-pill">GitHub Actions</span>
+            </div>
+            <div class="job-footer">
+              <span class="job-career">Career Track: QA Analyst &rarr; SDET (Software Dev Engineer in Test) &rarr;
+                Quality Engineering Director</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects Showcase Section: Real-World Business Systems & Applications -->
+    <section class="projects-showcase" id="projectsShowcase" aria-label="Real-world projects and business applications">
+      <div class="projects-glass-panel">
+
+        <!-- Projects Header -->
+        <div class="projects-header">
+          <div class="projects-badge">
+            <span class="projects-badge-dot" aria-hidden="true"></span>
+            PROJECTS / REAL-WORLD APPLICATIONS
+          </div>
+          <h2 class="projects-title">Real-World Software &amp; Business Systems</h2>
+          <p class="projects-subline">
+            Production-grade web applications, commercial business platforms, and enterprise portals developers build to
+            power modern businesses, streamline operations, and process financial transactions.
+          </p>
+        </div>
+
+        <!-- Filter Sub-Nav / Tabs -->
+        <div class="projects-nav-bar" role="tablist" aria-label="Project categories">
+          <button class="projects-tab active" data-filter="all" type="button" role="tab" aria-selected="true">
+            <span>✦ All Projects</span>
+          </button>
+          <button class="projects-tab" data-filter="ecommerce" type="button" role="tab" aria-selected="false">
+            <span> E-Commerce &amp; Retail</span>
+          </button>
+          <button class="projects-tab" data-filter="education" type="button" role="tab" aria-selected="false">
+            <span> Education &amp; Portals</span>
+          </button>
+          <button class="projects-tab" data-filter="enterprise" type="button" role="tab" aria-selected="false">
+            <span> Business &amp; Enterprise</span>
+          </button>
+          <button class="projects-tab" data-filter="saas" type="button" role="tab" aria-selected="false">
+            <span> SaaS &amp; Platforms</span>
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="real-projects-grid">
+
+          <!-- 01: E-Commerce Platform -->
+          <article class="real-project-card" data-cat="ecommerce">
+            <div class="project-card-top">
+              <span class="p-cat-badge badge-ecom">E-COMMERCE &amp; RETAIL</span>
+              <span class="p-tier-badge">Production Grade</span>
+            </div>
+            <div class="p-title-row">
+              <div class="p-icon-box" style="background:rgba(16, 185, 129, 0.15);color:#10b981;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="p-name">NextStore &mdash; Modern Headless E-Commerce Platform</h3>
+                <span class="p-subtitle">Multi-vendor marketplace &amp; storefront</span>
+              </div>
+            </div>
+            <p class="p-desc">
+              A high-conversion online store with instantaneous client search, product variant filtering, optimistic
+              cart management, Stripe checkout, automated tax calculations, and real-time inventory tracking.
+            </p>
+            <div class="p-features-box">
+              <span class="p-feat-heading">Key Features Built:</span>
+              <ul class="p-feat-list">
+                <li>Instant faceted product filtering (category, price range, sizing, in-stock status)</li>
+                <li>Persistent shopping cart synchronized across devices with Redis and local storage</li>
+                <li>Secure Stripe Elements checkout supporting Apple Pay, Google Pay, and cards</li>
+                <li>Admin inventory dashboard with automated low-stock webhooks and sales graphs</li>
+              </ul>
+            </div>
+            <div class="p-tech-stack">
+              <span class="tech-pill">Next.js 15</span>
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">Tailwind CSS</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">Prisma ORM</span>
+              <span class="tech-pill">Stripe API</span>
+              <span class="tech-pill">Redis</span>
+            </div>
+            <div class="p-footer">
+              <span class="p-arch-info"> Architecture: Server Actions, Edge Caching &amp; Webhooks</span>
+              <span class="p-status-dot-active">Live Production Ready</span>
+            </div>
+          </article>
+
+          <!-- 02: Student Management System -->
+          <article class="real-project-card" data-cat="education">
+            <div class="project-card-top">
+              <span class="p-cat-badge badge-edu">STUDENT MANAGEMENT SYSTEM</span>
+              <span class="p-tier-badge">Enterprise Tier</span>
+            </div>
+            <div class="p-title-row">
+              <div class="p-icon-box" style="background:rgba(59, 130, 246, 0.15);color:#3b82f6;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="p-name">EduTrack &mdash; Comprehensive University &amp; School Portal</h3>
+                <span class="p-subtitle">Academic ERP &amp; Student Information System</span>
+              </div>
+            </div>
+            <p class="p-desc">
+              An institutional academic management portal that handles student admissions, course registrations,
+              timetable scheduling, daily attendance tracking, automated GPA calculations, and tuition billing.
+            </p>
+            <div class="p-features-box">
+              <span class="p-feat-heading">Key Features Built:</span>
+              <ul class="p-feat-list">
+                <li>Three isolated role-based portals: Student, Faculty/Professor, and Admin Registrar</li>
+                <li>Digital gradebook with automated GPA/credit weighted score calculation and transcripts</li>
+                <li>Tuition fee invoicing with downloadable PDF receipts and online payment processing</li>
+                <li>Class timetable conflict-checker and student attendance tracking with QR verification</li>
+              </ul>
+            </div>
+            <div class="p-tech-stack">
+              <span class="tech-pill">React 19</span>
+              <span class="tech-pill">Node.js Express</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">JWT / RBAC</span>
+              <span class="tech-pill">Chart.js</span>
+              <span class="tech-pill">PDFKit</span>
+              <span class="tech-pill">Docker</span>
+            </div>
+            <div class="p-footer">
+              <span class="p-arch-info"> Architecture: Role-Based Access Control &amp; Relational Schemas</span>
+              <span class="p-status-dot-active">Multi-Tenant Ready</span>
+            </div>
+          </article>
+
+          <!-- 03: B2B CRM Platform -->
+          <article class="real-project-card" data-cat="enterprise">
+            <div class="project-card-top">
+              <span class="p-cat-badge badge-b2b">B2B SAAS &amp; ENTERPRISE</span>
+              <span class="p-tier-badge">Business Solution</span>
+            </div>
+            <div class="p-title-row">
+              <div class="p-icon-box" style="background:rgba(147, 51, 234, 0.15);color:#9333ea;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="p-name">ApexCRM &mdash; Sales Pipeline &amp; Customer Relationship Hub</h3>
+                <span class="p-subtitle">Commercial lead tracking &amp; revenue analytics</span>
+              </div>
+            </div>
+            <p class="p-desc">
+              A business platform designed for sales and marketing teams to track leads through customizable pipeline
+              stages, log client communication history, schedule follow-ups, and forecast quarterly revenue.
+            </p>
+            <div class="p-features-box">
+              <span class="p-feat-heading">Key Features Built:</span>
+              <ul class="p-feat-list">
+                <li>Interactive drag-and-drop deal stage Kanban board (Lead &rarr; Contacted &rarr; Closed/Won)</li>
+                <li>Automated email cadence sequences and calendar scheduling integration</li>
+                <li>Revenue forecasting analytics with interactive charts, conversion rates, and KPI metrics</li>
+                <li>CSV lead importing/exporting with data deduplication and activity audit trails</li>
+              </ul>
+            </div>
+            <div class="p-tech-stack">
+              <span class="tech-pill">Next.js</span>
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">Python FastAPI</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">@dnd-kit</span>
+              <span class="tech-pill">Apache ECharts</span>
+              <span class="tech-pill">SendGrid</span>
+            </div>
+            <div class="p-footer">
+              <span class="p-arch-info"> Architecture: Event-Driven Triggers &amp; Analytical DB Queries</span>
+              <span class="p-status-dot-active">Enterprise Tested</span>
+            </div>
+          </article>
+
+          <!-- 04: Healthcare & Clinic Portal -->
+          <article class="real-project-card" data-cat="enterprise">
+            <div class="project-card-top">
+              <span class="p-cat-badge badge-health">HEALTHCARE &amp; CLINIC</span>
+              <span class="p-tier-badge">HIPAA Compliant</span>
+            </div>
+            <div class="p-title-row">
+              <div class="p-icon-box" style="background:rgba(239, 68, 68, 0.15);color:#ef4444;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="p-name">MediCare &mdash; Clinic Scheduling &amp; Telehealth Patient Portal</h3>
+                <span class="p-subtitle">Doctor booking &amp; encrypted medical records</span>
+              </div>
+            </div>
+            <p class="p-desc">
+              A patient care and clinic operations platform allowing patients to book verified doctor appointments, join
+              encrypted WebRTC video consultations, view lab results, and receive automated SMS reminders.
+            </p>
+            <div class="p-features-box">
+              <span class="p-feat-heading">Key Features Built:</span>
+              <ul class="p-feat-list">
+                <li>Doctor calendar slot reservation with double-booking prevention locks</li>
+                <li>Peer-to-peer HD video telehealth consultations powered by WebRTC</li>
+                <li>Encrypted Electronic Health Records (EHR) with patient access control</li>
+                <li>Automated appointment SMS and email reminders via Twilio to reduce no-shows</li>
+              </ul>
+            </div>
+            <div class="p-tech-stack">
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">WebRTC</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">Twilio API</span>
+              <span class="tech-pill">AES-256 Encryption</span>
+            </div>
+            <div class="p-footer">
+              <span class="p-arch-info"> Architecture: Zero-Trust Data Encryption &amp; Realtime WebSockets</span>
+              <span class="p-status-dot-active">HIPAA Compliant Design</span>
+            </div>
+          </article>
+
+          <!-- 05: Real Estate Marketplace -->
+          <article class="real-project-card" data-cat="ecommerce">
+            <div class="project-card-top">
+              <span class="p-cat-badge badge-realestate">REAL ESTATE &amp; RENTALS</span>
+              <span class="p-tier-badge">Geospatial Platform</span>
+            </div>
+            <div class="p-title-row">
+              <div class="p-icon-box" style="background:rgba(245, 158, 11, 0.15);color:#d97706;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3 class="p-name">UrbanNest &mdash; Property Rental Marketplace &amp; Map Search</h3>
+                <span class="p-subtitle">Geospatial real estate portal with online leases</span>
+              </div>
+            </div>
+            <p class="p-desc">
+              A real estate discovery and leasing portal featuring interactive Mapbox radius searches, virtual 360&deg;
+              tours, digital rental applications, background check integrations, and monthly recurring rent payments.
+            </p>
+            <div class="p-features-box">
+              <span class="p-feat-heading">Key Features Built:</span>
+              <ul class="p-feat-list">
+                <li>Interactive geospatial map search with PostGIS radius queries and price pin clustering</li>
+                <li>Tenant application workflows with digital signature collection and lease PDF generation</li>
+                <li>Automated monthly rent collection via Stripe ACH bank transfers and credit cards</li>
+                <li>Landlord management dashboard with maintenance ticket tracking and revenue payouts</li>
+              </ul>
+            </div>
+            <div class="p-tech-stack">
+              <span class="tech-pill">Next.js 15</span>
+              <span class="tech-pill">PostGIS / PostgreSQL</span>
+              <span class="tech-pill">Mapbox GL</span>
+              <span class="tech-pill">Stripe ACH</span>
+              <span class="tech-pill">AWS S3</span>
+              <span class="tech-pill">Tailwind CSS</span>
+            </div>
+            <div class="p-footer">
+              <span class="p-arch-info"> Architecture: Geospatial Indexing &amp; Recurring Subscriptions</span>
+              <span class="p-status-dot-active">Production Architecture</span>
+            </div>
+          </article>
+
+          <!-- 06: Restaurant POS & QR Ordering -->
+          <article class="real-project-card" data-cat="saas">
+            <div class="project-card-top">
+              <span class="p-cat-badge badge-restaurant">RESTAURANT &amp; HOSPITALITY</span>
+              <span class="p-tier-badge">Real-Time POS</span>
+            </div>
+            <div class="p-title-row">
+              <div class="p-icon-box" style="background:rgba(236, 72, 153, 0.15);color:#ec4899;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                  <line x1="6" y1="1" x2="6" y2="4"></line>
+                  <line x1="10" y1="1" x2="10" y2="4"></line>
+                  <line x1="14" y1="1" x2="14" y2="4"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="p-name">BistroFlow &mdash; Table QR Ordering &amp; Kitchen POS System</h3>
+                <span class="p-subtitle">Real-time hospitality management platform</span>
+              </div>
+            </div>
+            <p class="p-desc">
+              A comprehensive dining platform combining contactless QR code ordering at tables with a real-time Kitchen
+              Display System (KDS), split check billing, and daily sales reconciliation for restaurant owners.
+            </p>
+            <div class="p-features-box">
+              <span class="p-feat-heading">Key Features Built:</span>
+              <ul class="p-feat-list">
+                <li>Instant QR table menus requiring zero mobile app download with Apple/Google Pay</li>
+                <li>Full-duplex WebSocket sync to the kitchen line screen with audio ticket alerts</li>
+                <li>Table floorplan editor with live occupancy and table turnaround time tracking</li>
+                <li>Ingredient inventory depletion calculator linked directly to menu orders</li>
+              </ul>
+            </div>
+            <div class="p-tech-stack">
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Socket.io</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">Tailwind CSS</span>
+              <span class="tech-pill">Web Bluetooth POS</span>
+            </div>
+            <div class="p-footer">
+              <span class="p-arch-info"> Architecture: Low-Latency WebSockets &amp; Offline Hardware Sync</span>
+              <span class="p-status-dot-active">Live Hospitality Suite</span>
+            </div>
+          </article>
+
+          <!-- 07: HR & Payroll System -->
+          <article class="real-project-card" data-cat="enterprise">
+            <div class="project-card-top">
+              <span class="p-cat-badge badge-hr">HUMAN RESOURCES &amp; FINTECH</span>
+              <span class="p-tier-badge">Enterprise Payroll</span>
+            </div>
+            <div class="p-title-row">
+              <div class="p-icon-box" style="background:rgba(20, 184, 166, 0.15);color:#0d9488;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="p-name">WorkForce HR &mdash; Employee Portal &amp; Automated Payroll</h3>
+                <span class="p-subtitle">Workforce operations &amp; tax compliance system</span>
+              </div>
+            </div>
+            <p class="p-desc">
+              An enterprise HR operating system managing employee directories, onboarding paperwork, PTO and sick leave
+              approval hierarchies, timecard clock-ins, and automated payroll runs with tax deduction reports.
+            </p>
+            <div class="p-features-box">
+              <span class="p-feat-heading">Key Features Built:</span>
+              <ul class="p-feat-list">
+                <li>Automated payroll calculation engine accounting for taxes, benefits, and deductions</li>
+                <li>Hierarchical PTO leave approval request workflow with team calendar synchronization</li>
+                <li>Employee self-service portal for downloading monthly pay slips and tax forms</li>
+                <li>Clock-in timecard verification with geolocation geofencing for remote &amp; on-site teams</li>
+              </ul>
+            </div>
+            <div class="p-tech-stack">
+              <span class="tech-pill">Next.js 15</span>
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">PostgreSQL</span>
+              <span class="tech-pill">Prisma ORM</span>
+              <span class="tech-pill">PDF Generation</span>
+            </div>
+            <div class="p-footer">
+              <span class="p-arch-info"> Architecture: Financial Transaction Precision &amp; Audit Logging</span>
+              <span class="p-status-dot-active">Corporate Standard</span>
+            </div>
+          </article>
+
+          <!-- 08: CheatCodeWin_ (Developer Bounties) -->
+          <article class="real-project-card" data-cat="saas">
+            <div class="project-card-top">
+              <span class="p-cat-badge badge-bounty">DEV PLATFORM &amp; COMPETITION</span>
+              <span class="p-tier-badge">Live Platform</span>
+            </div>
+            <div class="p-title-row">
+              <div class="p-icon-box" style="background:rgba(139, 92, 246, 0.15);color:#8b5cf6;">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                  <line x1="10" y1="18" x2="14" y2="6"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 class="p-name">CheatCodeWin_ &mdash; Real-World Challenges &amp; Cash Bounties</h3>
+                <span class="p-subtitle">Gamified competitive coding &amp; startup hiring platform</span>
+              </div>
+            </div>
+            <p class="p-desc">
+              A developer competition and talent discovery platform where programmers solve production-level bugs,
+              performance issues, and UI features for real cash prizes using AI, tutorials, and real tools.
+            </p>
+            <div class="p-features-box">
+              <span class="p-feat-heading">Key Features Built:</span>
+              <ul class="p-feat-list">
+                <li>Automated GitHub PR testing bot running unit and end-to-end tests in under 60 seconds</li>
+                <li>Cash bounty escrow system with automated instant developer payouts upon passing CI</li>
+                <li>Interactive live coding challenge environment with Chakra UI / React snippets</li>
+                <li>Sponsor portal for tech startups and hiring partners to post real-world bounties</li>
+              </ul>
+            </div>
+            <div class="p-tech-stack">
+              <span class="tech-pill">React 19</span>
+              <span class="tech-pill">Tailwind CSS</span>
+              <span class="tech-pill">WebSockets</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Docker CI/CD</span>
+              <span class="tech-pill">Stripe Connect</span>
+            </div>
+            <div class="p-footer">
+              <a href="landing.html" class="p-launch-btn" title="Open the full CheatCodeWin Landing Page">
+                <span>Launch Landing Page</span>
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5"
+                  aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+              <span class="p-status-dot-active">Live Showcase</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Languages Showcase Section -->
+    <section class="languages-showcase" id="languagesShowcase" aria-label="Programming languages showcase">
+      <div class="languages-glass-panel">
+        <div class="languages-header">
+          <div class="languages-badge">
+            <span class="languages-badge-dot" aria-hidden="true"></span>
+            LANGUAGES / 05
+          </div>
+          <h2 class="languages-title">Languages</h2>
+          <p class="languages-subline">The core programming languages and technologies that power modern web
+            development.</p>
+        </div>
+
+        <!-- Icon Pills Bar -->
+        <div class="languages-icons-bar" aria-label="Language icons">
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#E44D26">&#x276E;/&#x276F;</span>
+            HTML</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#264DE4">#</span> CSS</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#F7DF1E">JS</span> JavaScript</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#3178C6">TS</span> TypeScript</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#3776AB">Py</span> Python</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#61DAFB">⚛</span> React</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#339933">◆</span> Node.js</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#7952B3">B</span> Bootstrap</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#06B6D4">≋</span> Tailwind</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#F24E1E">▲</span> Figma</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#181717">⌥</span> Git</span>
+          <span class="lang-pill"><span class="lang-pill-icon" style="color:#E34F26">◇</span> Sass</span>
+        </div>
+
+        <!-- Language Cards Grid -->
+        <div class="languages-grid">
+
+          <!-- HTML -->
+          <div class="lang-card">
+            <div class="lang-card-top">
+              <div class="lang-card-icon">
+                <svg viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="42" height="42" rx="11" fill="#E44D26" />
+                  <text x="21" y="27" font-family="system-ui" font-size="16" font-weight="800" fill="#fff"
+                    text-anchor="middle">&#x276E;/&#x276F;</text>
+                </svg>
+              </div>
+              <div class="lang-meta">
+                <span class="lang-tag">MARKUP</span>
+                <h3 class="lang-name">HTML5</h3>
+              </div>
+            </div>
+            <p class="lang-desc">The backbone of every web page. HTML provides the structural foundation and semantic
+              meaning that browsers use to render content, forms, media, and interactive elements.</p>
+          </div>
+
+          <!-- CSS -->
+          <div class="lang-card">
+            <div class="lang-card-top">
+              <div class="lang-card-icon">
+                <svg viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="42" height="42" rx="11" fill="#264DE4" />
+                  <text x="21" y="27" font-family="system-ui" font-size="16" font-weight="800" fill="#fff"
+                    text-anchor="middle">{&thinsp;}</text>
+                </svg>
+              </div>
+              <div class="lang-meta">
+                <span class="lang-tag">STYLING</span>
+                <h3 class="lang-name">CSS3</h3>
+              </div>
+            </div>
+            <p class="lang-desc">Transforms raw HTML into visually stunning experiences. CSS handles layouts,
+              animations, responsive design, and brings creative vision to life through cascading style rules.</p>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="lang-card">
+            <div class="lang-card-top">
+              <div class="lang-card-icon">
+                <svg viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="42" height="42" rx="11" fill="#F7DF1E" />
+                  <text x="21" y="28" font-family="system-ui" font-size="18" font-weight="900" fill="#323330"
+                    text-anchor="middle">JS</text>
+                </svg>
+              </div>
+              <div class="lang-meta">
+                <span class="lang-tag">SCRIPTING</span>
+                <h3 class="lang-name">JavaScript</h3>
+              </div>
+            </div>
+            <p class="lang-desc">The engine of interactivity on the web. JavaScript powers dynamic content, real-time
+              updates, API integrations, and complex application logic across both frontend and backend.</p>
+          </div>
+
+          <!-- TypeScript -->
+          <div class="lang-card">
+            <div class="lang-card-top">
+              <div class="lang-card-icon">
+                <svg viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="42" height="42" rx="11" fill="#3178C6" />
+                  <text x="21" y="28" font-family="system-ui" font-size="18" font-weight="900" fill="#fff"
+                    text-anchor="middle">TS</text>
+                </svg>
+              </div>
+              <div class="lang-meta">
+                <span class="lang-tag">TYPED</span>
+                <h3 class="lang-name">TypeScript</h3>
+              </div>
+            </div>
+            <p class="lang-desc">A typed superset of JavaScript that catches errors at compile time. TypeScript improves
+              code quality, enables better tooling, and scales gracefully for large-scale applications.</p>
+          </div>
+
+          <!-- Python -->
+          <div class="lang-card">
+            <div class="lang-card-top">
+              <div class="lang-card-icon">
+                <svg viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="42" height="42" rx="11" fill="#3776AB" />
+                  <text x="21" y="28" font-family="system-ui" font-size="18" font-weight="900" fill="#FFD43B"
+                    text-anchor="middle">Py</text>
+                </svg>
+              </div>
+              <div class="lang-meta">
+                <span class="lang-tag">GENERAL PURPOSE</span>
+                <h3 class="lang-name">Python</h3>
+              </div>
+            </div>
+            <p class="lang-desc">A versatile, readable language excelling in web backends, data science, automation, and
+              AI. Python's clean syntax and vast ecosystem make it ideal for rapid development and prototyping.</p>
+          </div>
+
+          <!-- React -->
+          <div class="lang-card">
+            <div class="lang-card-top">
+              <div class="lang-card-icon">
+                <svg viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="42" height="42" rx="11" fill="#20232A" />
+                  <text x="21" y="28" font-family="system-ui" font-size="20" fill="#61DAFB"
+                    text-anchor="middle">⚛</text>
+                </svg>
+              </div>
+              <div class="lang-meta">
+                <span class="lang-tag">FRAMEWORK</span>
+                <h3 class="lang-name">React</h3>
+              </div>
+            </div>
+            <p class="lang-desc">A powerful JavaScript library for building component-based user interfaces. React's
+              virtual DOM, declarative patterns, and rich ecosystem make it the go-to choice for modern web apps.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> Divine Inovations </span>
+      <span>Built with code & curiosity</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
